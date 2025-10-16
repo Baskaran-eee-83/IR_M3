@@ -1,0 +1,22 @@
+Location,Pin Name,Module,Function,Direction,Custom Name,Analog,Start High,Weak Pullup,Open Drain,Slew Rate,Input Level Control,Interrupt on Change
+2,RA0,Pins,GPIO,input,IR7,false,false,false,false,true,true,none
+4,RA2,Pins,GPIO,input,IR6,false,false,false,false,true,true,none
+6,RA4,Pins,GPIO,input,IR5,false,false,false,false,true,true,none
+25,RC6,Pins,GPIO,input,IR2,false,false,false,false,true,true,none
+19,RD0,Pins,GPIO,input,IR8,false,false,false,false,true,true,
+21,RD2,Pins,GPIO,input,IR9,false,false,false,false,true,true,
+27,RD4,Pins,GPIO,input,IR1,false,false,false,false,true,true,
+29,RD6,Pins,GPIO,input,IR0,false,false,false,false,true,true,
+8,RE0,Pins,GPIO,input,IR4,false,false,false,false,true,true,
+10,RE2,Pins,GPIO,input,IR3,false,false,false,false,true,true,
+3,RA1,Pins,GPIO,output,LED6,false,false,false,false,true,true,none
+5,RA3,Pins,GPIO,output,LED5,false,false,false,false,true,true,none
+7,RA5,Pins,GPIO,output,LED4,false,false,false,false,true,true,none
+40,RB7,Pins,GPIO,output,LED7,false,false,false,false,true,true,none
+15,RC0,Pins,GPIO,output,modBUS_EN,false,false,false,false,true,true,none
+26,RC7,Pins,GPIO,output,LED2,false,false,false,false,true,true,none
+20,RD1,Pins,GPIO,output,LED8,false,false,false,false,true,true,
+22,RD3,Pins,GPIO,output,LED9,false,false,false,false,true,true,
+28,RD5,Pins,GPIO,output,LED1,false,false,false,false,true,true,
+30,RD7,Pins,GPIO,output,LED0,false,false,false,false,true,true,
+9,RE1,Pins,GPIO,output,LED3,false,false,false,false,true,true,

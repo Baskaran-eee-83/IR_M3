@@ -1,0 +1,18 @@
+.EVQPUJ02K :1 ;Black Tact Switch, SPST 50 mA @ 12 V ac 1.65mm
+EVQPUJ02K
+*STM S
+*NGS
+*PLB 1="NO_1" 2="COM_1" 3="NO_2" 4="COM_2"
+*MXP 4
+*DFN EVQPUJ02K
+~!Manufacturer_Name (Panasonic)
+~!Manufacturer_Part_Number (EVQPUJ02K)
+~!Mouser Part Number (-)
+~!Mouser Price/Stock (-)
+~!Arrow Part Number (-)
+~!Arrow Price/Stock (-)
+~!Link Datasheet (https://industrial.panasonic.com/ac/cdn/e/control/switch/light-touch/catalog/sw_lt_eng_smalls_side.pdf)
+~!Height (1.95mm)
+~!3D_Model (EVQPUJ02K)
+EVQPUJ02K
+1.1!U 2.1!U 3.1!U 4.1!U 

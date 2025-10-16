@@ -1,0 +1,219 @@
+[p GLOBOPT AUTOSTATIC IEEE_DBL IEEE_FLT PIC14 PIC14E ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip 16F15344 ]
+[d frameptr 6 ]
+"10 C:\Program Files\Microchip\xc8\v2.50\pic\sources\c99\common\sprcadd.c
+[v ___fladd __fladd `(d  1 e 4 0 ]
+"4 C:\Program Files\Microchip\xc8\v2.50\pic\sources\c99\common\Umul8_16.c
+[v __Umul8_16 _Umul8_16 `(ui  1 e 2 0 ]
+"56 D:\projects\sreenidhi\ir_M3\transFirmware\trans.X\main.c
+[v _main main `(v  1 e 1 0 ]
+"217
+[v _tim0Init tim0Init `(v  1 e 1 0 ]
+"50 D:\projects\sreenidhi\ir_M3\transFirmware\trans.X\mcc_generated_files/mcc.c
+[v _SYSTEM_Initialize SYSTEM_Initialize `(v  1 e 1 0 ]
+"57
+[v _OSCILLATOR_Initialize OSCILLATOR_Initialize `(v  1 e 1 0 ]
+"73
+[v _PMD_Initialize PMD_Initialize `(v  1 e 1 0 ]
+"55 D:\projects\sreenidhi\ir_M3\transFirmware\trans.X\mcc_generated_files/pin_manager.c
+[v _PIN_MANAGER_Initialize PIN_MANAGER_Initialize `(v  1 e 1 0 ]
+[s S130 . 1 `uc 1 RA0 1 0 :1:0 
+`uc 1 RA1 1 0 :1:1 
+`uc 1 RA2 1 0 :1:2 
+`uc 1 RA3 1 0 :1:3 
+`uc 1 RA4 1 0 :1:4 
+`uc 1 RA5 1 0 :1:5 
+]
+"461 C:/Program Files/Microchip/MPLABX/v6.15/packs/Microchip/PIC16F1xxxx_DFP/1.19.363/xc8\pic\include\proc\pic16f15344.h
+[u S137 . 1 `S130 1 . 1 0 ]
+[v _PORTAbits PORTAbits `VES137  1 e 1 @12 ]
+"597
+[v _TRISA TRISA `VEuc  1 e 1 @18 ]
+[s S75 . 1 `uc 1 TRISA0 1 0 :1:0 
+`uc 1 TRISA1 1 0 :1:1 
+`uc 1 TRISA2 1 0 :1:2 
+`uc 1 . 1 0 :1:3 
+`uc 1 TRISA4 1 0 :1:4 
+`uc 1 TRISA5 1 0 :1:5 
+]
+"612
+[u S82 . 1 `S75 1 . 1 0 ]
+[v _TRISAbits TRISAbits `VES82  1 e 1 @18 ]
+"642
+[v _TRISB TRISB `VEuc  1 e 1 @19 ]
+"681
+[v _TRISC TRISC `VEuc  1 e 1 @20 ]
+"743
+[v _LATA LATA `VEuc  1 e 1 @24 ]
+"788
+[v _LATB LATB `VEuc  1 e 1 @25 ]
+[s S153 . 1 `uc 1 . 1 0 :4:0 
+`uc 1 LATB4 1 0 :1:4 
+`uc 1 LATB5 1 0 :1:5 
+`uc 1 LATB6 1 0 :1:6 
+`uc 1 LATB7 1 0 :1:7 
+]
+"802
+[u S159 . 1 `S153 1 . 1 0 ]
+[v _LATBbits LATBbits `VES159  1 e 1 @25 ]
+"827
+[v _LATC LATC `VEuc  1 e 1 @26 ]
+[s S109 . 1 `uc 1 LATC0 1 0 :1:0 
+`uc 1 LATC1 1 0 :1:1 
+`uc 1 LATC2 1 0 :1:2 
+`uc 1 LATC3 1 0 :1:3 
+`uc 1 LATC4 1 0 :1:4 
+`uc 1 LATC5 1 0 :1:5 
+`uc 1 LATC6 1 0 :1:6 
+`uc 1 LATC7 1 0 :1:7 
+]
+"844
+[u S118 . 1 `S109 1 . 1 0 ]
+[v _LATCbits LATCbits `VES118  1 e 1 @26 ]
+"6616
+[v _TMR0L TMR0L `VEuc  1 e 1 @1436 ]
+"6754
+[v _TMR0H TMR0H `VEuc  1 e 1 @1437 ]
+[s S216 . 1 `uc 1 T0OUTPS 1 0 :4:0 
+`uc 1 T016BIT 1 0 :1:4 
+`uc 1 T0OUT 1 0 :1:5 
+`uc 1 . 1 0 :1:6 
+`uc 1 T0EN 1 0 :1:7 
+]
+"7028
+[s S222 . 1 `uc 1 T0OUTPS0 1 0 :1:0 
+`uc 1 T0OUTPS1 1 0 :1:1 
+`uc 1 T0OUTPS2 1 0 :1:2 
+`uc 1 T0OUTPS3 1 0 :1:3 
+]
+[u S227 . 1 `S216 1 . 1 0 `S222 1 . 1 0 ]
+[v _T0CON0bits T0CON0bits `VES227  1 e 1 @1438 ]
+[s S168 . 1 `uc 1 T0CKPS 1 0 :4:0 
+`uc 1 T0ASYNC 1 0 :1:4 
+`uc 1 T0CS 1 0 :3:5 
+]
+"7104
+[s S172 . 1 `uc 1 T0CKPS0 1 0 :1:0 
+`uc 1 T0CKPS1 1 0 :1:1 
+`uc 1 T0CKPS2 1 0 :1:2 
+`uc 1 T0CKPS3 1 0 :1:3 
+`uc 1 . 1 0 :1:4 
+`uc 1 T0CS0 1 0 :1:5 
+`uc 1 T0CS1 1 0 :1:6 
+`uc 1 T0CS2 1 0 :1:7 
+]
+[s S181 . 1 `uc 1 T0PS0 1 0 :1:0 
+`uc 1 T0PS1 1 0 :1:1 
+`uc 1 T0PS2 1 0 :1:2 
+`uc 1 T0PS3 1 0 :1:3 
+]
+[s S186 . 1 `uc 1 T0PS 1 0 :4:0 
+]
+[u S188 . 1 `S168 1 . 1 0 `S172 1 . 1 0 `S181 1 . 1 0 `S186 1 . 1 0 ]
+[v _T0CON1bits T0CON1bits `VES188  1 e 1 @1439 ]
+[s S242 . 1 `uc 1 INTF 1 0 :1:0 
+`uc 1 . 1 0 :3:1 
+`uc 1 IOCIF 1 0 :1:4 
+`uc 1 TMR0IF 1 0 :1:5 
+]
+"7934
+[u S247 . 1 `S242 1 . 1 0 ]
+[v _PIR0bits PIR0bits `VES247  1 e 1 @1804 ]
+"8505
+[v _PMD0 PMD0 `VEuc  1 e 1 @1942 ]
+"8550
+[v _PMD1 PMD1 `VEuc  1 e 1 @1943 ]
+"8598
+[v _PMD2 PMD2 `VEuc  1 e 1 @1944 ]
+"8643
+[v _PMD3 PMD3 `VEuc  1 e 1 @1945 ]
+"8693
+[v _PMD4 PMD4 `VEuc  1 e 1 @1946 ]
+"8733
+[v _PMD5 PMD5 `VEuc  1 e 1 @1947 ]
+"9795
+[v _OSCCON1 OSCCON1 `VEuc  1 e 1 @2189 ]
+"9935
+[v _OSCCON3 OSCCON3 `VEuc  1 e 1 @2191 ]
+"9969
+[v _OSCSTAT OSCSTAT `VEuc  1 e 1 @2192 ]
+"10021
+[v _OSCEN OSCEN `VEuc  1 e 1 @2193 ]
+"10067
+[v _OSCTUNE OSCTUNE `VEuc  1 e 1 @2194 ]
+"10125
+[v _OSCFRQ OSCFRQ `VEuc  1 e 1 @2195 ]
+"17950
+[v _ANSELA ANSELA `VEuc  1 e 1 @7992 ]
+[s S92 . 1 `uc 1 ANSA0 1 0 :1:0 
+`uc 1 ANSA1 1 0 :1:1 
+`uc 1 ANSA2 1 0 :1:2 
+`uc 1 . 1 0 :1:3 
+`uc 1 ANSA4 1 0 :1:4 
+`uc 1 ANSA5 1 0 :1:5 
+]
+"17965
+[u S99 . 1 `S92 1 . 1 0 ]
+[v _ANSELAbits ANSELAbits `VES99  1 e 1 @7992 ]
+"17995
+[v _WPUA WPUA `VEuc  1 e 1 @7993 ]
+"18045
+[v _ODCONA ODCONA `VEuc  1 e 1 @7994 ]
+"18090
+[v _SLRCONA SLRCONA `VEuc  1 e 1 @7995 ]
+"18135
+[v _INLVLA INLVLA `VEuc  1 e 1 @7996 ]
+"18335
+[v _ANSELB ANSELB `VEuc  1 e 1 @8003 ]
+"18374
+[v _WPUB WPUB `VEuc  1 e 1 @8004 ]
+"18413
+[v _ODCONB ODCONB `VEuc  1 e 1 @8005 ]
+"18452
+[v _SLRCONB SLRCONB `VEuc  1 e 1 @8006 ]
+"18491
+[v _INLVLB INLVLB `VEuc  1 e 1 @8007 ]
+"18647
+[v _ANSELC ANSELC `VEuc  1 e 1 @8014 ]
+"18709
+[v _WPUC WPUC `VEuc  1 e 1 @8015 ]
+"18771
+[v _ODCONC ODCONC `VEuc  1 e 1 @8016 ]
+"18833
+[v _SLRCONC SLRCONC `VEuc  1 e 1 @8017 ]
+"18895
+[v _INLVLC INLVLC `VEuc  1 e 1 @8018 ]
+"56 D:\projects\sreenidhi\ir_M3\transFirmware\trans.X\main.c
+[v _main main `(v  1 e 1 0 ]
+{
+"61
+[v main@i i `uc  1 a 1 1 ]
+"215
+} 0
+"217
+[v _tim0Init tim0Init `(v  1 e 1 0 ]
+{
+"221
+} 0
+"50 D:\projects\sreenidhi\ir_M3\transFirmware\trans.X\mcc_generated_files/mcc.c
+[v _SYSTEM_Initialize SYSTEM_Initialize `(v  1 e 1 0 ]
+{
+"55
+} 0
+"73
+[v _PMD_Initialize PMD_Initialize `(v  1 e 1 0 ]
+{
+"87
+} 0
+"55 D:\projects\sreenidhi\ir_M3\transFirmware\trans.X\mcc_generated_files/pin_manager.c
+[v _PIN_MANAGER_Initialize PIN_MANAGER_Initialize `(v  1 e 1 0 ]
+{
+"112
+} 0
+"57 D:\projects\sreenidhi\ir_M3\transFirmware\trans.X\mcc_generated_files/mcc.c
+[v _OSCILLATOR_Initialize OSCILLATOR_Initialize `(v  1 e 1 0 ]
+{
+"71
+} 0

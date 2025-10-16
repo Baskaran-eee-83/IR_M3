@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "EVQPUJ02K"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2019-01-15-17:59:21)
+    (mountForm default
+        (footprintRef "EVQPUJ02K")
+        (spec "System")
+    )
+)

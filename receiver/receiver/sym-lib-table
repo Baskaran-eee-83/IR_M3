@@ -1,0 +1,6 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "receiver")(type "KiCad")(uri "/home/bas/Documents/projects/sreenidhi/ir/receiver/lib/receiver.kicad_sym")(options "")(descr ""))
+  (lib (name "L293DD")(type "KiCad")(uri "D:/projects/sreenidhi/ir/receiver/lib/L293DD.kicad_sym")(options "")(descr ""))
+  (lib (name "RH100-8.00")(type "KiCad")(uri "/home/been/Documents/projects/sreenidhi/ir_M3/trasmitter/lib/RH100-8.000-20-3050-EXT-TR.kicad_sym")(options "")(descr ""))
+)

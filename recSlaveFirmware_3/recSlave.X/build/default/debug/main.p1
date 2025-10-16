@@ -1,0 +1,1762 @@
+Version 4.0 HI-TECH Software Intermediate Code
+"45 main.c
+[; ;main.c: 45:     {
+[s S1028 :1 `a 1 :1 `a 1 :1 `a 1 :1 `a 1 :1 `a 1 :1 `a 1 :1 `a 1 :1 `a 1 ]
+[n S1028 . IR0State IR1State IR2State IR3State IR4State IR5State IR6State IR7State ]
+"42
+[; ;main.c: 42: {
+[u S1027 `uc 1 `S1028 1 ]
+[n S1027 . state stateBit ]
+"721 C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 721:     struct {
+[s S43 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S43 . TRISB0 TRISB1 TRISB2 TRISB3 TRISB4 TRISB5 TRISB6 TRISB7 ]
+"720
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 720: typedef union {
+[u S42 `S43 1 ]
+[n S42 . . ]
+"732
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 732: extern volatile TRISBbits_t TRISBbits __attribute__((address(0x013)));
+[v _TRISBbits `VS42 ~T0 @X0 0 e@19 ]
+"19426
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 19426:     struct {
+[s S945 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S945 . ANSELB0 ANSELB1 ANSELB2 ANSELB3 ANSELB4 ANSELB5 ANSELB6 ANSELB7 ]
+"19436
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 19436:     struct {
+[s S946 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S946 . ANSB0 ANSB1 ANSB2 ANSB3 ANSB4 ANSB5 ANSB6 ANSB7 ]
+"19425
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 19425: typedef union {
+[u S944 `S945 1 `S946 1 ]
+[n S944 . . . ]
+"19447
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 19447: extern volatile ANSELBbits_t ANSELBbits __attribute__((address(0x1E96)));
+[v _ANSELBbits `VS944 ~T0 @X0 0 e@7830 ]
+"18468
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 18468: extern volatile unsigned char RX1PPS __attribute__((address(0x1E41)));
+[v _RX1PPS `Vuc ~T0 @X0 0 e@7745 ]
+"17432
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 17432: extern volatile unsigned char RB4PPS __attribute__((address(0x1D98)));
+[v _RB4PPS `Vuc ~T0 @X0 0 e@7576 ]
+"10017
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 10017: extern volatile unsigned char BAUD1CON __attribute__((address(0x612)));
+[v _BAUD1CON `Vuc ~T0 @X0 0 e@1554 ]
+"9893
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 9893: extern volatile unsigned char RC1STA __attribute__((address(0x610)));
+[v _RC1STA `Vuc ~T0 @X0 0 e@1552 ]
+"9955
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 9955: extern volatile unsigned char TX1STA __attribute__((address(0x611)));
+[v _TX1STA `Vuc ~T0 @X0 0 e@1553 ]
+"9853
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 9853: extern volatile unsigned char SP1BRGL __attribute__((address(0x60E)));
+[v _SP1BRGL `Vuc ~T0 @X0 0 e@1550 ]
+"9873
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 9873: extern volatile unsigned char SP1BRGH __attribute__((address(0x60F)));
+[v _SP1BRGH `Vuc ~T0 @X0 0 e@1551 ]
+[p mainexit ]
+"55 ./mcc_generated_files/system/system.h
+[; ;./mcc_generated_files/system/system.h: 55: void SYSTEM_Initialize(void);
+[v _SYSTEM_Initialize `(v ~T0 @X0 0 ef ]
+"149 ./mcc_generated_files/system/../nvm/nvm.h
+[; ;./mcc_generated_files/system/../nvm/nvm.h: 149: void NVM_UnlockKeySet(uint16_t unlockKey);
+[v _NVM_UnlockKeySet `(v ~T0 @X0 0 ef1`us ]
+"230
+[; ;./mcc_generated_files/system/../nvm/nvm.h: 230: void EEPROM_Write(eeprom_address_t address, eeprom_data_t data);
+[v _EEPROM_Write `(v ~T0 @X0 0 ef2`us`uc ]
+"217
+[; ;./mcc_generated_files/system/../nvm/nvm.h: 217: eeprom_data_t EEPROM_Read(eeprom_address_t address);
+[v _EEPROM_Read `(uc ~T0 @X0 0 ef1`us ]
+"514 C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 514:     struct {
+[s S35 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S35 . RB0 RB1 RB2 RB3 RB4 RB5 RB6 RB7 ]
+"513
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 513: typedef union {
+[u S34 `S35 1 ]
+[n S34 . . ]
+"525
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 525: extern volatile PORTBbits_t PORTBbits __attribute__((address(0x00D)));
+[v _PORTBbits `VS34 ~T0 @X0 0 e@13 ]
+"1225
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 1225:     struct {
+[s S63 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S63 . CLC3IF CLC4IF TX1IF RC1IF TX2IF RC2IF SSP1IF BCL1IF ]
+"1224
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 1224: typedef union {
+[u S62 `S63 1 ]
+[n S62 . . ]
+"1236
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 1236: extern volatile PIR3bits_t PIR3bits __attribute__((address(0x08F)));
+[v _PIR3bits `VS62 ~T0 @X0 0 e@143 ]
+"9899
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 9899:     struct {
+[s S494 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S494 . RX9D OERR FERR ADDEN CREN SREN RX9 SPEN ]
+"9898
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 9898: typedef union {
+[u S493 `S494 1 ]
+[n S493 . . ]
+"9910
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 9910: extern volatile RC1STAbits_t RC1STAbits __attribute__((address(0x610)));
+[v _RC1STAbits `VS493 ~T0 @X0 0 e@1552 ]
+[v F202 `(v ~T0 @X0 1 tf1`ul ]
+"20 C:\Program Files\Microchip\xc8\v2.50\pic\include\builtins.h
+[v __delay `JF202 ~T0 @X0 0 e ]
+[p i __delay ]
+"9806 C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 9806: extern volatile unsigned char RC1REG __attribute__((address(0x60C)));
+[v _RC1REG `Vuc ~T0 @X0 0 e@1548 ]
+"576
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 576:     struct {
+[s S37 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S37 . RC0 RC1 RC2 RC3 RC4 RC5 RC6 RC7 ]
+"575
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 575: typedef union {
+[u S36 `S37 1 ]
+[n S36 . . ]
+"587
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 587: extern volatile PORTCbits_t PORTCbits __attribute__((address(0x00E)));
+[v _PORTCbits `VS36 ~T0 @X0 0 e@14 ]
+"452
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 452:     struct {
+[s S33 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S33 . RA0 RA1 RA2 RA3 RA4 RA5 RA6 RA7 ]
+"451
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 451: typedef union {
+[u S32 `S33 1 ]
+[n S32 . . ]
+"463
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 463: extern volatile PORTAbits_t PORTAbits __attribute__((address(0x00C)));
+[v _PORTAbits `VS32 ~T0 @X0 0 e@12 ]
+"928
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 928:     struct {
+[s S51 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S51 . LATB0 LATB1 LATB2 LATB3 LATB4 LATB5 LATB6 LATB7 ]
+"927
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 927: typedef union {
+[u S50 `S51 1 ]
+[n S50 . . ]
+"939
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 939: extern volatile LATBbits_t LATBbits __attribute__((address(0x019)));
+[v _LATBbits `VS50 ~T0 @X0 0 e@25 ]
+"38 main.c
+[; ;main.c: 38: void EUSART1_Write(uint8_t data);
+[v _EUSART1_Write `(v ~T0 @X0 0 ef1`uc ]
+"9961 C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 9961:     struct {
+[s S496 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S496 . TX9D TRMT BRGH SENDB SYNC TXEN TX9 CSRC ]
+"9960
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 9960: typedef union {
+[u S495 `S496 1 ]
+[n S495 . . ]
+"9972
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 9972: extern volatile TX1STAbits_t TX1STAbits __attribute__((address(0x611)));
+[v _TX1STAbits `VS495 ~T0 @X0 0 e@1553 ]
+"9826
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 9826: extern volatile unsigned char TX1REG __attribute__((address(0x60D)));
+[v _TX1REG `Vuc ~T0 @X0 0 e@1549 ]
+"110 C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 110: __asm("INDF0 equ 00h");
+[; <" INDF0 equ 00h ;# ">
+"130
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 130: __asm("INDF1 equ 01h");
+[; <" INDF1 equ 01h ;# ">
+"150
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 150: __asm("PCL equ 02h");
+[; <" PCL equ 02h ;# ">
+"170
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 170: __asm("STATUS equ 03h");
+[; <" STATUS equ 03h ;# ">
+"233
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 233: __asm("FSR0L equ 04h");
+[; <" FSR0L equ 04h ;# ">
+"253
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 253: __asm("FSR0H equ 05h");
+[; <" FSR0H equ 05h ;# ">
+"277
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 277: __asm("FSR1L equ 06h");
+[; <" FSR1L equ 06h ;# ">
+"297
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 297: __asm("FSR1H equ 07h");
+[; <" FSR1H equ 07h ;# ">
+"317
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 317: __asm("BSR equ 08h");
+[; <" BSR equ 08h ;# ">
+"375
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 375: __asm("WREG equ 09h");
+[; <" WREG equ 09h ;# ">
+"395
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 395: __asm("PCLATH equ 0Ah");
+[; <" PCLATH equ 0Ah ;# ">
+"415
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 415: __asm("INTCON equ 0Bh");
+[; <" INTCON equ 0Bh ;# ">
+"448
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 448: __asm("PORTA equ 0Ch");
+[; <" PORTA equ 0Ch ;# ">
+"510
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 510: __asm("PORTB equ 0Dh");
+[; <" PORTB equ 0Dh ;# ">
+"572
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 572: __asm("PORTC equ 0Eh");
+[; <" PORTC equ 0Eh ;# ">
+"634
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 634: __asm("PORTE equ 010h");
+[; <" PORTE equ 010h ;# ">
+"655
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 655: __asm("TRISA equ 012h");
+[; <" TRISA equ 012h ;# ">
+"717
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 717: __asm("TRISB equ 013h");
+[; <" TRISB equ 013h ;# ">
+"779
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 779: __asm("TRISC equ 014h");
+[; <" TRISC equ 014h ;# ">
+"841
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 841: __asm("TRISE equ 016h");
+[; <" TRISE equ 016h ;# ">
+"862
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 862: __asm("LATA equ 018h");
+[; <" LATA equ 018h ;# ">
+"924
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 924: __asm("LATB equ 019h");
+[; <" LATB equ 019h ;# ">
+"986
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 986: __asm("LATC equ 01Ah");
+[; <" LATC equ 01Ah ;# ">
+"1048
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 1048: __asm("LATE equ 01Ch");
+[; <" LATE equ 01Ch ;# ">
+"1069
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 1069: __asm("PIR0 equ 08Ch");
+[; <" PIR0 equ 08Ch ;# ">
+"1102
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 1102: __asm("PIR1 equ 08Dh");
+[; <" PIR1 equ 08Dh ;# ">
+"1159
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 1159: __asm("PIR2 equ 08Eh");
+[; <" PIR2 equ 08Eh ;# ">
+"1221
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 1221: __asm("PIR3 equ 08Fh");
+[; <" PIR3 equ 08Fh ;# ">
+"1283
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 1283: __asm("PIR4 equ 090h");
+[; <" PIR4 equ 090h ;# ">
+"1333
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 1333: __asm("PIE0 equ 096h");
+[; <" PIE0 equ 096h ;# ">
+"1366
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 1366: __asm("PIE1 equ 097h");
+[; <" PIE1 equ 097h ;# ">
+"1423
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 1423: __asm("PIE2 equ 098h");
+[; <" PIE2 equ 098h ;# ">
+"1485
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 1485: __asm("PIE3 equ 099h");
+[; <" PIE3 equ 099h ;# ">
+"1547
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 1547: __asm("PIE4 equ 09Ah");
+[; <" PIE4 equ 09Ah ;# ">
+"1597
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 1597: __asm("WDTCON equ 018Ch");
+[; <" WDTCON equ 018Ch ;# ">
+"1684
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 1684: __asm("BORCON equ 018Dh");
+[; <" BORCON equ 018Dh ;# ">
+"1711
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 1711: __asm("PCON0 equ 018Eh");
+[; <" PCON0 equ 018Eh ;# ">
+"1768
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 1768: __asm("PCON1 equ 018Fh");
+[; <" PCON1 equ 018Fh ;# ">
+"1789
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 1789: __asm("TMR0L equ 019Ch");
+[; <" TMR0L equ 019Ch ;# ">
+"1794
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 1794: __asm("TMR0 equ 019Ch");
+[; <" TMR0 equ 019Ch ;# ">
+"1927
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 1927: __asm("TMR0H equ 019Dh");
+[; <" TMR0H equ 019Dh ;# ">
+"1932
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 1932: __asm("PR0 equ 019Dh");
+[; <" PR0 equ 019Dh ;# ">
+"2181
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 2181: __asm("T0CON0 equ 019Eh");
+[; <" T0CON0 equ 019Eh ;# ">
+"2305
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 2305: __asm("T0CON1 equ 019Fh");
+[; <" T0CON1 equ 019Fh ;# ">
+"2447
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 2447: __asm("OSCCON2 equ 020Eh");
+[; <" OSCCON2 equ 020Eh ;# ">
+"2489
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 2489: __asm("OSCCON3 equ 020Fh");
+[; <" OSCCON3 equ 020Fh ;# ">
+"2510
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 2510: __asm("OSCSTAT equ 0210h");
+[; <" OSCSTAT equ 0210h ;# ">
+"2561
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 2561: __asm("OSCEN equ 0211h");
+[; <" OSCEN equ 0211h ;# ">
+"2606
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 2606: __asm("OSCTUNE equ 0212h");
+[; <" OSCTUNE equ 0212h ;# ">
+"2664
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 2664: __asm("OSCFRQ equ 0213h");
+[; <" OSCFRQ equ 0213h ;# ">
+"2704
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 2704: __asm("ACTCON equ 0214h");
+[; <" ACTCON equ 0214h ;# ">
+"2745
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 2745: __asm("TMR1 equ 028Ch");
+[; <" TMR1 equ 028Ch ;# ">
+"2752
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 2752: __asm("TMR1L equ 028Ch");
+[; <" TMR1L equ 028Ch ;# ">
+"2922
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 2922: __asm("TMR1H equ 028Dh");
+[; <" TMR1H equ 028Dh ;# ">
+"3042
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 3042: __asm("T1CON equ 028Eh");
+[; <" T1CON equ 028Eh ;# ">
+"3138
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 3138: __asm("T1GCON equ 028Fh");
+[; <" T1GCON equ 028Fh ;# ">
+"3143
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 3143: __asm("PR1 equ 028Fh");
+[; <" PR1 equ 028Fh ;# ">
+"3334
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 3334: __asm("T1GATE equ 0290h");
+[; <" T1GATE equ 0290h ;# ">
+"3339
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 3339: __asm("TMR1GATE equ 0290h");
+[; <" TMR1GATE equ 0290h ;# ">
+"3500
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 3500: __asm("T1CLK equ 0291h");
+[; <" T1CLK equ 0291h ;# ">
+"3505
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 3505: __asm("TMR1CLK equ 0291h");
+[; <" TMR1CLK equ 0291h ;# ">
+"3666
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 3666: __asm("TMR3 equ 0292h");
+[; <" TMR3 equ 0292h ;# ">
+"3673
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 3673: __asm("TMR3L equ 0292h");
+[; <" TMR3L equ 0292h ;# ">
+"3843
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 3843: __asm("TMR3H equ 0293h");
+[; <" TMR3H equ 0293h ;# ">
+"3963
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 3963: __asm("T3CON equ 0294h");
+[; <" T3CON equ 0294h ;# ">
+"4059
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 4059: __asm("T3GCON equ 0295h");
+[; <" T3GCON equ 0295h ;# ">
+"4064
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 4064: __asm("PR3 equ 0295h");
+[; <" PR3 equ 0295h ;# ">
+"4255
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 4255: __asm("T3GATE equ 0296h");
+[; <" T3GATE equ 0296h ;# ">
+"4260
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 4260: __asm("TMR3GATE equ 0296h");
+[; <" TMR3GATE equ 0296h ;# ">
+"4421
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 4421: __asm("T3CLK equ 0297h");
+[; <" T3CLK equ 0297h ;# ">
+"4426
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 4426: __asm("TMR3CLK equ 0297h");
+[; <" TMR3CLK equ 0297h ;# ">
+"4587
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 4587: __asm("T2TMR equ 030Ch");
+[; <" T2TMR equ 030Ch ;# ">
+"4592
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 4592: __asm("TMR2 equ 030Ch");
+[; <" TMR2 equ 030Ch ;# ">
+"4641
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 4641: __asm("T2PR equ 030Dh");
+[; <" T2PR equ 030Dh ;# ">
+"4646
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 4646: __asm("PR2 equ 030Dh");
+[; <" PR2 equ 030Dh ;# ">
+"4695
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 4695: __asm("T2CON equ 030Eh");
+[; <" T2CON equ 030Eh ;# ">
+"4841
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 4841: __asm("T2HLT equ 030Fh");
+[; <" T2HLT equ 030Fh ;# ">
+"4981
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 4981: __asm("T2CLKCON equ 0310h");
+[; <" T2CLKCON equ 0310h ;# ">
+"4986
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 4986: __asm("T2CLK equ 0310h");
+[; <" T2CLK equ 0310h ;# ">
+"5139
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 5139: __asm("T2RST equ 0311h");
+[; <" T2RST equ 0311h ;# ">
+"5219
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 5219: __asm("T4TMR equ 0312h");
+[; <" T4TMR equ 0312h ;# ">
+"5224
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 5224: __asm("TMR4 equ 0312h");
+[; <" TMR4 equ 0312h ;# ">
+"5273
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 5273: __asm("T4PR equ 0313h");
+[; <" T4PR equ 0313h ;# ">
+"5278
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 5278: __asm("PR4 equ 0313h");
+[; <" PR4 equ 0313h ;# ">
+"5327
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 5327: __asm("T4CON equ 0314h");
+[; <" T4CON equ 0314h ;# ">
+"5473
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 5473: __asm("T4HLT equ 0315h");
+[; <" T4HLT equ 0315h ;# ">
+"5613
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 5613: __asm("T4CLKCON equ 0316h");
+[; <" T4CLKCON equ 0316h ;# ">
+"5618
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 5618: __asm("T4CLK equ 0316h");
+[; <" T4CLK equ 0316h ;# ">
+"5771
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 5771: __asm("T4RST equ 0317h");
+[; <" T4RST equ 0317h ;# ">
+"5851
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 5851: __asm("T6TMR equ 0318h");
+[; <" T6TMR equ 0318h ;# ">
+"5856
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 5856: __asm("TMR6 equ 0318h");
+[; <" TMR6 equ 0318h ;# ">
+"5905
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 5905: __asm("T6PR equ 0319h");
+[; <" T6PR equ 0319h ;# ">
+"5910
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 5910: __asm("PR6 equ 0319h");
+[; <" PR6 equ 0319h ;# ">
+"5959
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 5959: __asm("T6CON equ 031Ah");
+[; <" T6CON equ 031Ah ;# ">
+"6105
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 6105: __asm("T6HLT equ 031Bh");
+[; <" T6HLT equ 031Bh ;# ">
+"6245
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 6245: __asm("T6CLKCON equ 031Ch");
+[; <" T6CLKCON equ 031Ch ;# ">
+"6250
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 6250: __asm("T6CLK equ 031Ch");
+[; <" T6CLK equ 031Ch ;# ">
+"6403
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 6403: __asm("T6RST equ 031Dh");
+[; <" T6RST equ 031Dh ;# ">
+"6483
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 6483: __asm("CCPR1 equ 038Ch");
+[; <" CCPR1 equ 038Ch ;# ">
+"6490
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 6490: __asm("CCPR1L equ 038Ch");
+[; <" CCPR1L equ 038Ch ;# ">
+"6510
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 6510: __asm("CCPR1H equ 038Dh");
+[; <" CCPR1H equ 038Dh ;# ">
+"6530
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 6530: __asm("CCP1CON equ 038Eh");
+[; <" CCP1CON equ 038Eh ;# ">
+"6657
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 6657: __asm("CCP1CAP equ 038Fh");
+[; <" CCP1CAP equ 038Fh ;# ">
+"6737
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 6737: __asm("CCPR2 equ 0390h");
+[; <" CCPR2 equ 0390h ;# ">
+"6744
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 6744: __asm("CCPR2L equ 0390h");
+[; <" CCPR2L equ 0390h ;# ">
+"6764
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 6764: __asm("CCPR2H equ 0391h");
+[; <" CCPR2H equ 0391h ;# ">
+"6784
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 6784: __asm("CCP2CON equ 0392h");
+[; <" CCP2CON equ 0392h ;# ">
+"6911
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 6911: __asm("CCP2CAP equ 0393h");
+[; <" CCP2CAP equ 0393h ;# ">
+"6991
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 6991: __asm("CCPTMRS0 equ 039Fh");
+[; <" CCPTMRS0 equ 039Fh ;# ">
+"7017
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 7017: __asm("PWM3DC equ 040Ch");
+[; <" PWM3DC equ 040Ch ;# ">
+"7024
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 7024: __asm("PWM3DCL equ 040Ch");
+[; <" PWM3DCL equ 040Ch ;# ">
+"7045
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 7045: __asm("PWM3DCH equ 040Dh");
+[; <" PWM3DCH equ 040Dh ;# ">
+"7065
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 7065: __asm("PWM3CON equ 040Eh");
+[; <" PWM3CON equ 040Eh ;# ">
+"7121
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 7121: __asm("PWM4DC equ 040Fh");
+[; <" PWM4DC equ 040Fh ;# ">
+"7128
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 7128: __asm("PWM4DCL equ 040Fh");
+[; <" PWM4DCL equ 040Fh ;# ">
+"7149
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 7149: __asm("PWM4DCH equ 0410h");
+[; <" PWM4DCH equ 0410h ;# ">
+"7169
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 7169: __asm("PWM4CON equ 0411h");
+[; <" PWM4CON equ 0411h ;# ">
+"7225
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 7225: __asm("PWM5DC equ 0412h");
+[; <" PWM5DC equ 0412h ;# ">
+"7232
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 7232: __asm("PWM5DCL equ 0412h");
+[; <" PWM5DCL equ 0412h ;# ">
+"7253
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 7253: __asm("PWM5DCH equ 0413h");
+[; <" PWM5DCH equ 0413h ;# ">
+"7273
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 7273: __asm("PWM5CON equ 0414h");
+[; <" PWM5CON equ 0414h ;# ">
+"7329
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 7329: __asm("PWMTMRS0 equ 041Fh");
+[; <" PWMTMRS0 equ 041Fh ;# ">
+"7363
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 7363: __asm("NCO1ACC equ 048Ch");
+[; <" NCO1ACC equ 048Ch ;# ">
+"7370
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 7370: __asm("NCO1ACCL equ 048Ch");
+[; <" NCO1ACCL equ 048Ch ;# ">
+"7498
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 7498: __asm("NCO1ACCH equ 048Dh");
+[; <" NCO1ACCH equ 048Dh ;# ">
+"7626
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 7626: __asm("NCO1ACCU equ 048Eh");
+[; <" NCO1ACCU equ 048Eh ;# ">
+"7708
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 7708: __asm("NCO1INC equ 048Fh");
+[; <" NCO1INC equ 048Fh ;# ">
+"7715
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 7715: __asm("NCO1INCL equ 048Fh");
+[; <" NCO1INCL equ 048Fh ;# ">
+"7843
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 7843: __asm("NCO1INCH equ 0490h");
+[; <" NCO1INCH equ 0490h ;# ">
+"7971
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 7971: __asm("NCO1INCU equ 0491h");
+[; <" NCO1INCU equ 0491h ;# ">
+"8051
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 8051: __asm("NCO1CON equ 0492h");
+[; <" NCO1CON equ 0492h ;# ">
+"8119
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 8119: __asm("NCO1CLK equ 0493h");
+[; <" NCO1CLK equ 0493h ;# ">
+"8249
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 8249: __asm("CWG1CLK equ 050Ch");
+[; <" CWG1CLK equ 050Ch ;# ">
+"8254
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 8254: __asm("CWG1CLKCON equ 050Ch");
+[; <" CWG1CLKCON equ 050Ch ;# ">
+"8303
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 8303: __asm("CWG1ISM equ 050Dh");
+[; <" CWG1ISM equ 050Dh ;# ">
+"8308
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 8308: __asm("CWG1DAT equ 050Dh");
+[; <" CWG1DAT equ 050Dh ;# ">
+"8477
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 8477: __asm("CWG1DBR equ 050Eh");
+[; <" CWG1DBR equ 050Eh ;# ">
+"8581
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 8581: __asm("CWG1DBF equ 050Fh");
+[; <" CWG1DBF equ 050Fh ;# ">
+"8685
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 8685: __asm("CWG1CON0 equ 0510h");
+[; <" CWG1CON0 equ 0510h ;# ">
+"8786
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 8786: __asm("CWG1CON1 equ 0511h");
+[; <" CWG1CON1 equ 0511h ;# ">
+"8864
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 8864: __asm("CWG1AS0 equ 0512h");
+[; <" CWG1AS0 equ 0512h ;# ">
+"8972
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 8972: __asm("CWG1AS1 equ 0513h");
+[; <" CWG1AS1 equ 0513h ;# ">
+"9034
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 9034: __asm("CWG1STR equ 0514h");
+[; <" CWG1STR equ 0514h ;# ">
+"9146
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 9146: __asm("CLCnCON equ 058Ch");
+[; <" CLCnCON equ 058Ch ;# ">
+"9211
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 9211: __asm("CLCnPOL equ 058Dh");
+[; <" CLCnPOL equ 058Dh ;# ">
+"9256
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 9256: __asm("CLCnSEL0 equ 058Eh");
+[; <" CLCnSEL0 equ 058Eh ;# ">
+"9314
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 9314: __asm("CLCnSEL1 equ 058Fh");
+[; <" CLCnSEL1 equ 058Fh ;# ">
+"9372
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 9372: __asm("CLCnSEL2 equ 0590h");
+[; <" CLCnSEL2 equ 0590h ;# ">
+"9430
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 9430: __asm("CLCnSEL3 equ 0591h");
+[; <" CLCnSEL3 equ 0591h ;# ">
+"9488
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 9488: __asm("CLCnGLS0 equ 0592h");
+[; <" CLCnGLS0 equ 0592h ;# ">
+"9550
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 9550: __asm("CLCnGLS1 equ 0593h");
+[; <" CLCnGLS1 equ 0593h ;# ">
+"9612
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 9612: __asm("CLCnGLS2 equ 0594h");
+[; <" CLCnGLS2 equ 0594h ;# ">
+"9674
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 9674: __asm("CLCnGLS3 equ 0595h");
+[; <" CLCnGLS3 equ 0595h ;# ">
+"9736
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 9736: __asm("CLCSELECT equ 0596h");
+[; <" CLCSELECT equ 0596h ;# ">
+"9770
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 9770: __asm("CLCDATA equ 0597h");
+[; <" CLCDATA equ 0597h ;# ">
+"9808
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 9808: __asm("RC1REG equ 060Ch");
+[; <" RC1REG equ 060Ch ;# ">
+"9828
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 9828: __asm("TX1REG equ 060Dh");
+[; <" TX1REG equ 060Dh ;# ">
+"9848
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 9848: __asm("SP1BRG equ 060Eh");
+[; <" SP1BRG equ 060Eh ;# ">
+"9855
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 9855: __asm("SP1BRGL equ 060Eh");
+[; <" SP1BRGL equ 060Eh ;# ">
+"9875
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 9875: __asm("SP1BRGH equ 060Fh");
+[; <" SP1BRGH equ 060Fh ;# ">
+"9895
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 9895: __asm("RC1STA equ 0610h");
+[; <" RC1STA equ 0610h ;# ">
+"9957
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 9957: __asm("TX1STA equ 0611h");
+[; <" TX1STA equ 0611h ;# ">
+"10019
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 10019: __asm("BAUD1CON equ 0612h");
+[; <" BAUD1CON equ 0612h ;# ">
+"10071
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 10071: __asm("RC2REG equ 0616h");
+[; <" RC2REG equ 0616h ;# ">
+"10091
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 10091: __asm("TX2REG equ 0617h");
+[; <" TX2REG equ 0617h ;# ">
+"10111
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 10111: __asm("SP2BRG equ 0618h");
+[; <" SP2BRG equ 0618h ;# ">
+"10118
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 10118: __asm("SP2BRGL equ 0618h");
+[; <" SP2BRGL equ 0618h ;# ">
+"10138
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 10138: __asm("SP2BRGH equ 0619h");
+[; <" SP2BRGH equ 0619h ;# ">
+"10158
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 10158: __asm("RC2STA equ 061Ah");
+[; <" RC2STA equ 061Ah ;# ">
+"10220
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 10220: __asm("TX2STA equ 061Bh");
+[; <" TX2STA equ 061Bh ;# ">
+"10282
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 10282: __asm("BAUD2CON equ 061Ch");
+[; <" BAUD2CON equ 061Ch ;# ">
+"10334
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 10334: __asm("SSP1BUF equ 068Ch");
+[; <" SSP1BUF equ 068Ch ;# ">
+"10354
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 10354: __asm("SSP1ADD equ 068Dh");
+[; <" SSP1ADD equ 068Dh ;# ">
+"10474
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 10474: __asm("SSP1MSK equ 068Eh");
+[; <" SSP1MSK equ 068Eh ;# ">
+"10544
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 10544: __asm("SSP1STAT equ 068Fh");
+[; <" SSP1STAT equ 068Fh ;# ">
+"10908
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 10908: __asm("SSP1CON1 equ 0690h");
+[; <" SSP1CON1 equ 0690h ;# ">
+"11028
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 11028: __asm("SSP1CON2 equ 0691h");
+[; <" SSP1CON2 equ 0691h ;# ">
+"11215
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 11215: __asm("SSP1CON3 equ 0692h");
+[; <" SSP1CON3 equ 0692h ;# ">
+"11277
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 11277: __asm("SSP2BUF equ 0696h");
+[; <" SSP2BUF equ 0696h ;# ">
+"11297
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 11297: __asm("SSP2ADD equ 0697h");
+[; <" SSP2ADD equ 0697h ;# ">
+"11417
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 11417: __asm("SSP2MSK equ 0698h");
+[; <" SSP2MSK equ 0698h ;# ">
+"11487
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 11487: __asm("SSP2STAT equ 0699h");
+[; <" SSP2STAT equ 0699h ;# ">
+"11851
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 11851: __asm("SSP2CON1 equ 069Ah");
+[; <" SSP2CON1 equ 069Ah ;# ">
+"11971
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 11971: __asm("SSP2CON2 equ 069Bh");
+[; <" SSP2CON2 equ 069Bh ;# ">
+"12158
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 12158: __asm("SSP2CON3 equ 069Ch");
+[; <" SSP2CON3 equ 069Ch ;# ">
+"12220
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 12220: __asm("FVRCON equ 0100Ch");
+[; <" FVRCON equ 0100Ch ;# ">
+"12311
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 12311: __asm("CPCON equ 0100Dh");
+[; <" CPCON equ 0100Dh ;# ">
+"12356
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 12356: __asm("ZCDCON equ 0101Fh");
+[; <" ZCDCON equ 0101Fh ;# ">
+"12436
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 12436: __asm("CM1CON0 equ 0108Ch");
+[; <" CM1CON0 equ 0108Ch ;# ">
+"12528
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 12528: __asm("CM1CON1 equ 0108Dh");
+[; <" CM1CON1 equ 0108Dh ;# ">
+"12568
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 12568: __asm("CM1NCH equ 0108Eh");
+[; <" CM1NCH equ 0108Eh ;# ">
+"12628
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 12628: __asm("CM1PCH equ 0108Fh");
+[; <" CM1PCH equ 0108Fh ;# ">
+"12688
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 12688: __asm("CMOUT equ 0109Fh");
+[; <" CMOUT equ 0109Fh ;# ">
+"12693
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 12693: __asm("CMSTAT equ 0109Fh");
+[; <" CMSTAT equ 0109Fh ;# ">
+"12726
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 12726: __asm("DAC1CON equ 0110Ch");
+[; <" DAC1CON equ 0110Ch ;# ">
+"12804
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 12804: __asm("DAC1DATL equ 0110Dh");
+[; <" DAC1DATL equ 0110Dh ;# ">
+"12832
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 12832: __asm("NVMADR equ 01C8Ch");
+[; <" NVMADR equ 01C8Ch ;# ">
+"12839
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 12839: __asm("NVMADRL equ 01C8Ch");
+[; <" NVMADRL equ 01C8Ch ;# ">
+"12909
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 12909: __asm("NVMADRH equ 01C8Dh");
+[; <" NVMADRH equ 01C8Dh ;# ">
+"12973
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 12973: __asm("NVMDAT equ 01C8Eh");
+[; <" NVMDAT equ 01C8Eh ;# ">
+"12980
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 12980: __asm("NVMDATL equ 01C8Eh");
+[; <" NVMDATL equ 01C8Eh ;# ">
+"13050
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 13050: __asm("NVMDATH equ 01C8Fh");
+[; <" NVMDATH equ 01C8Fh ;# ">
+"13108
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 13108: __asm("NVMCON1 equ 01C90h");
+[; <" NVMCON1 equ 01C90h ;# ">
+"13164
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 13164: __asm("NVMCON2 equ 01C91h");
+[; <" NVMCON2 equ 01C91h ;# ">
+"13184
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 13184: __asm("ADLTH equ 01D0Ch");
+[; <" ADLTH equ 01D0Ch ;# ">
+"13191
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 13191: __asm("ADLTHL equ 01D0Ch");
+[; <" ADLTHL equ 01D0Ch ;# ">
+"13319
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 13319: __asm("ADLTHH equ 01D0Dh");
+[; <" ADLTHH equ 01D0Dh ;# ">
+"13447
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 13447: __asm("ADUTH equ 01D0Eh");
+[; <" ADUTH equ 01D0Eh ;# ">
+"13454
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 13454: __asm("ADUTHL equ 01D0Eh");
+[; <" ADUTHL equ 01D0Eh ;# ">
+"13582
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 13582: __asm("ADUTHH equ 01D0Fh");
+[; <" ADUTHH equ 01D0Fh ;# ">
+"13710
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 13710: __asm("ADERR equ 01D10h");
+[; <" ADERR equ 01D10h ;# ">
+"13717
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 13717: __asm("ADERRL equ 01D10h");
+[; <" ADERRL equ 01D10h ;# ">
+"13845
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 13845: __asm("ADERRH equ 01D11h");
+[; <" ADERRH equ 01D11h ;# ">
+"13973
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 13973: __asm("ADSTPT equ 01D12h");
+[; <" ADSTPT equ 01D12h ;# ">
+"13980
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 13980: __asm("ADSTPTL equ 01D12h");
+[; <" ADSTPTL equ 01D12h ;# ">
+"14108
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 14108: __asm("ADSTPTH equ 01D13h");
+[; <" ADSTPTH equ 01D13h ;# ">
+"14236
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 14236: __asm("ADFLTR equ 01D14h");
+[; <" ADFLTR equ 01D14h ;# ">
+"14243
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 14243: __asm("ADFLTRL equ 01D14h");
+[; <" ADFLTRL equ 01D14h ;# ">
+"14371
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 14371: __asm("ADFLTRH equ 01D15h");
+[; <" ADFLTRH equ 01D15h ;# ">
+"14501
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 14501: __asm("ADACC equ 01D16h");
+[; <" ADACC equ 01D16h ;# ">
+"14508
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 14508: __asm("ADACCL equ 01D16h");
+[; <" ADACCL equ 01D16h ;# ">
+"14636
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 14636: __asm("ADACCH equ 01D17h");
+[; <" ADACCH equ 01D17h ;# ">
+"14764
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 14764: __asm("ADACCU equ 01D18h");
+[; <" ADACCU equ 01D18h ;# ">
+"14820
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 14820: __asm("ADCNT equ 01D19h");
+[; <" ADCNT equ 01D19h ;# ">
+"14948
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 14948: __asm("ADRPT equ 01D1Ah");
+[; <" ADRPT equ 01D1Ah ;# ">
+"15076
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 15076: __asm("ADPREV equ 01D1Bh");
+[; <" ADPREV equ 01D1Bh ;# ">
+"15083
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 15083: __asm("ADPREVL equ 01D1Bh");
+[; <" ADPREVL equ 01D1Bh ;# ">
+"15211
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 15211: __asm("ADPREVH equ 01D1Ch");
+[; <" ADPREVH equ 01D1Ch ;# ">
+"15339
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 15339: __asm("ADRES equ 01D1Dh");
+[; <" ADRES equ 01D1Dh ;# ">
+"15346
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 15346: __asm("ADRESL equ 01D1Dh");
+[; <" ADRESL equ 01D1Dh ;# ">
+"15474
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 15474: __asm("ADRESH equ 01D1Eh");
+[; <" ADRESH equ 01D1Eh ;# ">
+"15594
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 15594: __asm("ADPCH equ 01D1Fh");
+[; <" ADPCH equ 01D1Fh ;# ">
+"15652
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 15652: __asm("ADACQ equ 01D21h");
+[; <" ADACQ equ 01D21h ;# ">
+"15659
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 15659: __asm("ADACQL equ 01D21h");
+[; <" ADACQL equ 01D21h ;# ">
+"15787
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 15787: __asm("ADACQH equ 01D22h");
+[; <" ADACQH equ 01D22h ;# ">
+"15879
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 15879: __asm("ADCAP equ 01D23h");
+[; <" ADCAP equ 01D23h ;# ">
+"15931
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 15931: __asm("ADPRE equ 01D24h");
+[; <" ADPRE equ 01D24h ;# ">
+"15938
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 15938: __asm("ADPREL equ 01D24h");
+[; <" ADPREL equ 01D24h ;# ">
+"16066
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 16066: __asm("ADPREH equ 01D25h");
+[; <" ADPREH equ 01D25h ;# ">
+"16158
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 16158: __asm("ADCON0 equ 01D26h");
+[; <" ADCON0 equ 01D26h ;# ">
+"16268
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 16268: __asm("ADCON1 equ 01D27h");
+[; <" ADCON1 equ 01D27h ;# ">
+"16340
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 16340: __asm("ADCON2 equ 01D28h");
+[; <" ADCON2 equ 01D28h ;# ">
+"16482
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 16482: __asm("ADCON3 equ 01D29h");
+[; <" ADCON3 equ 01D29h ;# ">
+"16612
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 16612: __asm("ADSTAT equ 01D2Ah");
+[; <" ADSTAT equ 01D2Ah ;# ">
+"16744
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 16744: __asm("ADREF equ 01D2Bh");
+[; <" ADREF equ 01D2Bh ;# ">
+"16800
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 16800: __asm("ADACT equ 01D2Ch");
+[; <" ADACT equ 01D2Ch ;# ">
+"16904
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 16904: __asm("ADCLK equ 01D2Dh");
+[; <" ADCLK equ 01D2Dh ;# ">
+"17008
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 17008: __asm("ADCG1A equ 01D2Eh");
+[; <" ADCG1A equ 01D2Eh ;# ">
+"17070
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 17070: __asm("ADCG1B equ 01D2Fh");
+[; <" ADCG1B equ 01D2Fh ;# ">
+"17132
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 17132: __asm("ADCG1C equ 01D30h");
+[; <" ADCG1C equ 01D30h ;# ">
+"17194
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 17194: __asm("RA0PPS equ 01D8Ch");
+[; <" RA0PPS equ 01D8Ch ;# ">
+"17214
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 17214: __asm("RA1PPS equ 01D8Dh");
+[; <" RA1PPS equ 01D8Dh ;# ">
+"17234
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 17234: __asm("RA2PPS equ 01D8Eh");
+[; <" RA2PPS equ 01D8Eh ;# ">
+"17254
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 17254: __asm("RA3PPS equ 01D8Fh");
+[; <" RA3PPS equ 01D8Fh ;# ">
+"17274
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 17274: __asm("RA4PPS equ 01D90h");
+[; <" RA4PPS equ 01D90h ;# ">
+"17294
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 17294: __asm("RA5PPS equ 01D91h");
+[; <" RA5PPS equ 01D91h ;# ">
+"17314
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 17314: __asm("RA6PPS equ 01D92h");
+[; <" RA6PPS equ 01D92h ;# ">
+"17334
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 17334: __asm("RA7PPS equ 01D93h");
+[; <" RA7PPS equ 01D93h ;# ">
+"17354
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 17354: __asm("RB0PPS equ 01D94h");
+[; <" RB0PPS equ 01D94h ;# ">
+"17374
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 17374: __asm("RB1PPS equ 01D95h");
+[; <" RB1PPS equ 01D95h ;# ">
+"17394
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 17394: __asm("RB2PPS equ 01D96h");
+[; <" RB2PPS equ 01D96h ;# ">
+"17414
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 17414: __asm("RB3PPS equ 01D97h");
+[; <" RB3PPS equ 01D97h ;# ">
+"17434
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 17434: __asm("RB4PPS equ 01D98h");
+[; <" RB4PPS equ 01D98h ;# ">
+"17454
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 17454: __asm("RB5PPS equ 01D99h");
+[; <" RB5PPS equ 01D99h ;# ">
+"17474
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 17474: __asm("RB6PPS equ 01D9Ah");
+[; <" RB6PPS equ 01D9Ah ;# ">
+"17494
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 17494: __asm("RB7PPS equ 01D9Bh");
+[; <" RB7PPS equ 01D9Bh ;# ">
+"17514
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 17514: __asm("RC0PPS equ 01D9Ch");
+[; <" RC0PPS equ 01D9Ch ;# ">
+"17534
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 17534: __asm("RC1PPS equ 01D9Dh");
+[; <" RC1PPS equ 01D9Dh ;# ">
+"17554
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 17554: __asm("RC2PPS equ 01D9Eh");
+[; <" RC2PPS equ 01D9Eh ;# ">
+"17574
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 17574: __asm("RC3PPS equ 01D9Fh");
+[; <" RC3PPS equ 01D9Fh ;# ">
+"17594
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 17594: __asm("RC4PPS equ 01DA0h");
+[; <" RC4PPS equ 01DA0h ;# ">
+"17614
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 17614: __asm("RC5PPS equ 01DA1h");
+[; <" RC5PPS equ 01DA1h ;# ">
+"17634
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 17634: __asm("RC6PPS equ 01DA2h");
+[; <" RC6PPS equ 01DA2h ;# ">
+"17654
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 17654: __asm("RC7PPS equ 01DA3h");
+[; <" RC7PPS equ 01DA3h ;# ">
+"17674
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 17674: __asm("PPSLOCK equ 01E0Ch");
+[; <" PPSLOCK equ 01E0Ch ;# ">
+"17694
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 17694: __asm("INTPPS equ 01E0Dh");
+[; <" INTPPS equ 01E0Dh ;# ">
+"17752
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 17752: __asm("T0CKIPPS equ 01E0Eh");
+[; <" T0CKIPPS equ 01E0Eh ;# ">
+"17810
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 17810: __asm("T1CKIPPS equ 01E0Fh");
+[; <" T1CKIPPS equ 01E0Fh ;# ">
+"17868
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 17868: __asm("T1GPPS equ 01E10h");
+[; <" T1GPPS equ 01E10h ;# ">
+"17926
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 17926: __asm("T3CKIPPS equ 01E11h");
+[; <" T3CKIPPS equ 01E11h ;# ">
+"17946
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 17946: __asm("T3GPPS equ 01E12h");
+[; <" T3GPPS equ 01E12h ;# ">
+"17966
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 17966: __asm("T2INPPS equ 01E19h");
+[; <" T2INPPS equ 01E19h ;# ">
+"18024
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 18024: __asm("T4INPPS equ 01E1Ah");
+[; <" T4INPPS equ 01E1Ah ;# ">
+"18044
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 18044: __asm("T6INPPS equ 01E1Bh");
+[; <" T6INPPS equ 01E1Bh ;# ">
+"18064
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 18064: __asm("CCP1PPS equ 01E1Eh");
+[; <" CCP1PPS equ 01E1Eh ;# ">
+"18122
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 18122: __asm("CCP2PPS equ 01E1Fh");
+[; <" CCP2PPS equ 01E1Fh ;# ">
+"18180
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 18180: __asm("CWG1PPS equ 01E39h");
+[; <" CWG1PPS equ 01E39h ;# ">
+"18238
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 18238: __asm("CLCIN0PPS equ 01E3Dh");
+[; <" CLCIN0PPS equ 01E3Dh ;# ">
+"18296
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 18296: __asm("CLCIN1PPS equ 01E3Eh");
+[; <" CLCIN1PPS equ 01E3Eh ;# ">
+"18354
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 18354: __asm("CLCIN2PPS equ 01E3Fh");
+[; <" CLCIN2PPS equ 01E3Fh ;# ">
+"18412
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 18412: __asm("CLCIN3PPS equ 01E40h");
+[; <" CLCIN3PPS equ 01E40h ;# ">
+"18470
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 18470: __asm("RX1PPS equ 01E41h");
+[; <" RX1PPS equ 01E41h ;# ">
+"18475
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 18475: __asm("TX1CKPPS equ 01E41h");
+[; <" TX1CKPPS equ 01E41h ;# ">
+"18508
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 18508: __asm("CK1PPS equ 01E42h");
+[; <" CK1PPS equ 01E42h ;# ">
+"18513
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 18513: __asm("RX1DTPPS equ 01E42h");
+[; <" RX1DTPPS equ 01E42h ;# ">
+"18546
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 18546: __asm("RX2PPS equ 01E43h");
+[; <" RX2PPS equ 01E43h ;# ">
+"18551
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 18551: __asm("TX2CKPPS equ 01E43h");
+[; <" TX2CKPPS equ 01E43h ;# ">
+"18584
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 18584: __asm("CK2PPS equ 01E44h");
+[; <" CK2PPS equ 01E44h ;# ">
+"18589
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 18589: __asm("RX2DTPPS equ 01E44h");
+[; <" RX2DTPPS equ 01E44h ;# ">
+"18622
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 18622: __asm("SSP1CLKPPS equ 01E47h");
+[; <" SSP1CLKPPS equ 01E47h ;# ">
+"18680
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 18680: __asm("SSP1DATPPS equ 01E48h");
+[; <" SSP1DATPPS equ 01E48h ;# ">
+"18738
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 18738: __asm("SSP1SSPPS equ 01E49h");
+[; <" SSP1SSPPS equ 01E49h ;# ">
+"18796
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 18796: __asm("SSP2CLKPPS equ 01E4Ah");
+[; <" SSP2CLKPPS equ 01E4Ah ;# ">
+"18816
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 18816: __asm("SSP2DATPPS equ 01E4Bh");
+[; <" SSP2DATPPS equ 01E4Bh ;# ">
+"18836
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 18836: __asm("SSP2SSPPS equ 01E4Ch");
+[; <" SSP2SSPPS equ 01E4Ch ;# ">
+"18856
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 18856: __asm("ADACTPPS equ 01E50h");
+[; <" ADACTPPS equ 01E50h ;# ">
+"18876
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 18876: __asm("ANSELA equ 01E8Ch");
+[; <" ANSELA equ 01E8Ch ;# ">
+"18988
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 18988: __asm("WPUA equ 01E8Dh");
+[; <" WPUA equ 01E8Dh ;# ">
+"19050
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 19050: __asm("ODCONA equ 01E8Eh");
+[; <" ODCONA equ 01E8Eh ;# ">
+"19112
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 19112: __asm("SLRCONA equ 01E8Fh");
+[; <" SLRCONA equ 01E8Fh ;# ">
+"19174
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 19174: __asm("INLVLA equ 01E90h");
+[; <" INLVLA equ 01E90h ;# ">
+"19236
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 19236: __asm("IOCAP equ 01E91h");
+[; <" IOCAP equ 01E91h ;# ">
+"19298
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 19298: __asm("IOCAN equ 01E92h");
+[; <" IOCAN equ 01E92h ;# ">
+"19360
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 19360: __asm("IOCAF equ 01E93h");
+[; <" IOCAF equ 01E93h ;# ">
+"19422
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 19422: __asm("ANSELB equ 01E96h");
+[; <" ANSELB equ 01E96h ;# ">
+"19534
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 19534: __asm("WPUB equ 01E97h");
+[; <" WPUB equ 01E97h ;# ">
+"19596
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 19596: __asm("ODCONB equ 01E98h");
+[; <" ODCONB equ 01E98h ;# ">
+"19658
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 19658: __asm("SLRCONB equ 01E99h");
+[; <" SLRCONB equ 01E99h ;# ">
+"19720
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 19720: __asm("INLVLB equ 01E9Ah");
+[; <" INLVLB equ 01E9Ah ;# ">
+"19782
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 19782: __asm("IOCBP equ 01E9Bh");
+[; <" IOCBP equ 01E9Bh ;# ">
+"19844
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 19844: __asm("IOCBN equ 01E9Ch");
+[; <" IOCBN equ 01E9Ch ;# ">
+"19906
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 19906: __asm("IOCBF equ 01E9Dh");
+[; <" IOCBF equ 01E9Dh ;# ">
+"19968
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 19968: __asm("ANSELC equ 01EA0h");
+[; <" ANSELC equ 01EA0h ;# ">
+"20080
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 20080: __asm("WPUC equ 01EA1h");
+[; <" WPUC equ 01EA1h ;# ">
+"20142
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 20142: __asm("ODCONC equ 01EA2h");
+[; <" ODCONC equ 01EA2h ;# ">
+"20204
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 20204: __asm("SLRCONC equ 01EA3h");
+[; <" SLRCONC equ 01EA3h ;# ">
+"20266
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 20266: __asm("INLVLC equ 01EA4h");
+[; <" INLVLC equ 01EA4h ;# ">
+"20328
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 20328: __asm("IOCCP equ 01EA5h");
+[; <" IOCCP equ 01EA5h ;# ">
+"20390
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 20390: __asm("IOCCN equ 01EA6h");
+[; <" IOCCN equ 01EA6h ;# ">
+"20452
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 20452: __asm("IOCCF equ 01EA7h");
+[; <" IOCCF equ 01EA7h ;# ">
+"20514
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 20514: __asm("WPUE equ 01EB5h");
+[; <" WPUE equ 01EB5h ;# ">
+"20535
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 20535: __asm("INLVLE equ 01EB8h");
+[; <" INLVLE equ 01EB8h ;# ">
+"20556
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 20556: __asm("IOCEP equ 01EB9h");
+[; <" IOCEP equ 01EB9h ;# ">
+"20577
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 20577: __asm("IOCEN equ 01EBAh");
+[; <" IOCEN equ 01EBAh ;# ">
+"20598
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 20598: __asm("IOCEF equ 01EBBh");
+[; <" IOCEF equ 01EBBh ;# ">
+"20619
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 20619: __asm("RB1I2C equ 01EE3h");
+[; <" RB1I2C equ 01EE3h ;# ">
+"20652
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 20652: __asm("RB2I2C equ 01EE4h");
+[; <" RB2I2C equ 01EE4h ;# ">
+"20685
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 20685: __asm("RC3I2C equ 01EEBh");
+[; <" RC3I2C equ 01EEBh ;# ">
+"20718
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 20718: __asm("RC4I2C equ 01EECh");
+[; <" RC4I2C equ 01EECh ;# ">
+"20751
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 20751: __asm("UMTOAP equ 01F0Ch");
+[; <" UMTOAP equ 01F0Ch ;# ">
+"20771
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 20771: __asm("UMTOAL equ 01F0Dh");
+[; <" UMTOAL equ 01F0Dh ;# ">
+"20791
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 20791: __asm("UMTOAH equ 01F0Eh");
+[; <" UMTOAH equ 01F0Eh ;# ">
+"20811
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 20811: __asm("STATUS_SHAD equ 01FE4h");
+[; <" STATUS_SHAD equ 01FE4h ;# ">
+"20851
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 20851: __asm("WREG_SHAD equ 01FE5h");
+[; <" WREG_SHAD equ 01FE5h ;# ">
+"20871
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 20871: __asm("BSR_SHAD equ 01FE6h");
+[; <" BSR_SHAD equ 01FE6h ;# ">
+"20891
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 20891: __asm("PCLATH_SHAD equ 01FE7h");
+[; <" PCLATH_SHAD equ 01FE7h ;# ">
+"20911
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 20911: __asm("FSR0_SHAD equ 01FE8h");
+[; <" FSR0_SHAD equ 01FE8h ;# ">
+"20918
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 20918: __asm("FSR0L_SHAD equ 01FE8h");
+[; <" FSR0L_SHAD equ 01FE8h ;# ">
+"20938
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 20938: __asm("FSR0H_SHAD equ 01FE9h");
+[; <" FSR0H_SHAD equ 01FE9h ;# ">
+"20958
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 20958: __asm("FSR1_SHAD equ 01FEAh");
+[; <" FSR1_SHAD equ 01FEAh ;# ">
+"20965
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 20965: __asm("FSR1L_SHAD equ 01FEAh");
+[; <" FSR1L_SHAD equ 01FEAh ;# ">
+"20985
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 20985: __asm("FSR1H_SHAD equ 01FEBh");
+[; <" FSR1H_SHAD equ 01FEBh ;# ">
+"21005
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 21005: __asm("STKPTR equ 01FEDh");
+[; <" STKPTR equ 01FEDh ;# ">
+"21049
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 21049: __asm("TOSL equ 01FEEh");
+[; <" TOSL equ 01FEEh ;# ">
+"21119
+[; ;C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic16f18056.h: 21119: __asm("TOSH equ 01FEFh");
+[; <" TOSH equ 01FEFh ;# ">
+"40 main.c
+[; ;main.c: 40: uint8_t response,en=0,uartData[2],uartDataCount=0,status=0;
+[v _response `uc ~T0 @X0 1 e ]
+[v _en `uc ~T0 @X0 1 e ]
+[i _en
+-> -> 0 `i `uc
+]
+[v _uartData `uc ~T0 @X0 -> 2 `i e ]
+[v _uartDataCount `uc ~T0 @X0 1 e ]
+[i _uartDataCount
+-> -> 0 `i `uc
+]
+[v _status `uc ~T0 @X0 1 e ]
+[i _status
+-> -> 0 `i `uc
+]
+"57
+[; ;main.c: 57: stat_struct stat,statByPass,statFinal;
+[v _stat `S1027 ~T0 @X0 1 e ]
+[v _statByPass `S1027 ~T0 @X0 1 e ]
+[v _statFinal `S1027 ~T0 @X0 1 e ]
+"64
+[; ;main.c: 64: void uartinit(void)
+[v _uartinit `(v ~T0 @X0 1 ef ]
+"65
+[; ;main.c: 65: {
+{
+[e :U _uartinit ]
+[f ]
+"66
+[; ;main.c: 66:     TRISBbits.TRISB5=1;
+[e = . . _TRISBbits 0 5 -> -> 1 `i `uc ]
+"67
+[; ;main.c: 67:     TRISBbits.TRISB4=1;
+[e = . . _TRISBbits 0 4 -> -> 1 `i `uc ]
+"68
+[; ;main.c: 68:     ANSELBbits.ANSB5=0;
+[e = . . _ANSELBbits 1 5 -> -> 0 `i `uc ]
+"69
+[; ;main.c: 69:     ANSELBbits.ANSB4=0;
+[e = . . _ANSELBbits 1 4 -> -> 0 `i `uc ]
+"70
+[; ;main.c: 70:     RX1PPS = 0xD;
+[e = _RX1PPS -> -> 13 `i `uc ]
+"71
+[; ;main.c: 71:     RB4PPS = 0x0E;
+[e = _RB4PPS -> -> 14 `i `uc ]
+"73
+[; ;main.c: 73:     BAUD1CON = 0x48;
+[e = _BAUD1CON -> -> 72 `i `uc ]
+"75
+[; ;main.c: 75:     RC1STA = 0x90;
+[e = _RC1STA -> -> 144 `i `uc ]
+"77
+[; ;main.c: 77:     TX1STA = 0x26;
+[e = _TX1STA -> -> 38 `i `uc ]
+"79
+[; ;main.c: 79:     SP1BRGL = 138;
+[e = _SP1BRGL -> -> 138 `i `uc ]
+"81
+[; ;main.c: 81:     SP1BRGH = 0x0;
+[e = _SP1BRGH -> -> 0 `i `uc ]
+"85
+[; ;main.c: 85: }
+[e :UE 1029 ]
+}
+[v $root$_main `(v ~T0 @X0 0 e ]
+"87
+[; ;main.c: 87: int main(void)
+[v _main `(i ~T0 @X0 1 ef ]
+"88
+[; ;main.c: 88: {
+{
+[e :U _main ]
+[f ]
+"89
+[; ;main.c: 89:     SYSTEM_Initialize();
+[e ( _SYSTEM_Initialize ..  ]
+"93
+[; ;main.c: 93:     uartinit();
+[e ( _uartinit ..  ]
+"94
+[; ;main.c: 94:      TRISBbits.TRISB7=0;
+[e = . . _TRISBbits 0 7 -> -> 0 `i `uc ]
+"95
+[; ;main.c: 95:     ANSELBbits.ANSB7=0;
+[e = . . _ANSELBbits 1 7 -> -> 0 `i `uc ]
+"108
+[; ;main.c: 108:     NVM_UnlockKeySet((0xAA55U));
+[e ( _NVM_UnlockKeySet (1 -> -> 43605 `ui `us ]
+"109
+[; ;main.c: 109:     EEPROM_Write((0xF000U),0x00);
+[e ( _EEPROM_Write (2 , -> -> 61440 `ui `us -> -> 0 `i `uc ]
+"111
+[; ;main.c: 111:     statByPass.state=EEPROM_Read((0xF000U));
+[e = . _statByPass 0 ( _EEPROM_Read (1 -> -> 61440 `ui `us ]
+"112
+[; ;main.c: 112:     statByPass.state=0x00;
+[e = . _statByPass 0 -> -> 0 `i `uc ]
+"114
+[; ;main.c: 114:     while(1)
+[e :U 1032 ]
+"115
+[; ;main.c: 115:     {
+{
+"116
+[; ;main.c: 116:          PORTBbits.RB7=1;
+[e = . . _PORTBbits 0 7 -> -> 1 `i `uc ]
+"117
+[; ;main.c: 117:       if(PIR3bits.RC1IF==1)
+[e $ ! == -> . . _PIR3bits 0 3 `i -> 1 `i 1034  ]
+"118
+[; ;main.c: 118:       {
+{
+"119
+[; ;main.c: 119:         PIR3bits.RC1IF=0;
+[e = . . _PIR3bits 0 3 -> -> 0 `i `uc ]
+"120
+[; ;main.c: 120:         if(RC1STAbits.OERR==1)
+[e $ ! == -> . . _RC1STAbits 0 1 `i -> 1 `i 1035  ]
+"121
+[; ;main.c: 121:         {
+{
+"122
+[; ;main.c: 122:             RC1STAbits.CREN=0;
+[e = . . _RC1STAbits 0 4 -> -> 0 `i `uc ]
+"123
+[; ;main.c: 123:             _delay((unsigned long)((1)*(32000000/4000000.0)));
+[e ( __delay (1 -> * -> -> 1 `i `d / -> -> 32000000 `l `d .4000000.0 `ul ]
+"124
+[; ;main.c: 124:             RC1STAbits.CREN=1;
+[e = . . _RC1STAbits 0 4 -> -> 1 `i `uc ]
+"125
+[; ;main.c: 125:             uartDataCount=0;
+[e = _uartDataCount -> -> 0 `i `uc ]
+"126
+[; ;main.c: 126:         }
+}
+[e :U 1035 ]
+"127
+[; ;main.c: 127:         if(RC1REG==0x01)
+[e $ ! == -> _RC1REG `i -> 1 `i 1036  ]
+"128
+[; ;main.c: 128:             uartDataCount=0;
+[e = _uartDataCount -> -> 0 `i `uc ]
+[e :U 1036 ]
+"129
+[; ;main.c: 129:          uartData[uartDataCount]=RC1REG;
+[e = *U + &U _uartData * -> _uartDataCount `ux -> -> # *U &U _uartData `ui `ux _RC1REG ]
+"130
+[; ;main.c: 130:          uartDataCount++;
+[e ++ _uartDataCount -> -> 1 `i `uc ]
+"131
+[; ;main.c: 131:          if(uartDataCount>=2)
+[e $ ! >= -> _uartDataCount `i -> 2 `i 1037  ]
+"132
+[; ;main.c: 132:          {
+{
+"133
+[; ;main.c: 133:             uartDataCount=0;
+[e = _uartDataCount -> -> 0 `i `uc ]
+"134
+[; ;main.c: 134:             if(*(uartData)==0x01)
+[e $ ! == -> *U &U _uartData `i -> 1 `i 1038  ]
+"135
+[; ;main.c: 135:             {
+{
+"136
+[; ;main.c: 136:                 if(*(uartData+1)=='S')
+[e $ ! == -> *U + &U _uartData * -> -> 1 `i `x -> -> # *U &U _uartData `i `x `ui -> 83 `ui 1039  ]
+"137
+[; ;main.c: 137:                 {
+{
+"138
+[; ;main.c: 138:                     en=1;
+[e = _en -> -> 1 `i `uc ]
+"139
+[; ;main.c: 139:                 }
+}
+[e $U 1040  ]
+"140
+[; ;main.c: 140:                 else
+[e :U 1039 ]
+"141
+[; ;main.c: 141:                 {
+{
+"142
+[; ;main.c: 142:                     en=0;
+[e = _en -> -> 0 `i `uc ]
+"143
+[; ;main.c: 143:                 }
+}
+[e :U 1040 ]
+"144
+[; ;main.c: 144:             }
+}
+[e :U 1038 ]
+"145
+[; ;main.c: 145:          }
+}
+[e :U 1037 ]
+"146
+[; ;main.c: 146:         }
+}
+[e :U 1034 ]
+"147
+[; ;main.c: 147:          PORTBbits.RB7=0;
+[e = . . _PORTBbits 0 7 -> -> 0 `i `uc ]
+"149
+[; ;main.c: 149:         if(en==1)
+[e $ ! == -> _en `i -> 1 `i 1041  ]
+"150
+[; ;main.c: 150:         {
+{
+"151
+[; ;main.c: 151:             _delay((unsigned long)((450)*(32000000/4000000.0)));
+[e ( __delay (1 -> * -> -> 450 `i `d / -> -> 32000000 `l `d .4000000.0 `ul ]
+"152
+[; ;main.c: 152:             if(PORTBbits.RB1==1)
+[e $ ! == -> . . _PORTBbits 0 1 `i -> 1 `i 1042  ]
+"153
+[; ;main.c: 153:             {
+{
+"154
+[; ;main.c: 154:                 stat.stateBit.IR0State=1;
+[e = . . _stat 1 0 -> -> 1 `i `a ]
+"156
+[; ;main.c: 156:             }
+}
+[e $U 1043  ]
+"157
+[; ;main.c: 157:             else
+[e :U 1042 ]
+"158
+[; ;main.c: 158:             {
+{
+"159
+[; ;main.c: 159:                 stat.stateBit.IR0State=0;
+[e = . . _stat 1 0 -> -> 0 `i `a ]
+"161
+[; ;main.c: 161:             }
+}
+[e :U 1043 ]
+"163
+[; ;main.c: 163:             _delay((unsigned long)((420)*(32000000/4000000.0)));
+[e ( __delay (1 -> * -> -> 420 `i `d / -> -> 32000000 `l `d .4000000.0 `ul ]
+"164
+[; ;main.c: 164:             if(PORTCbits.RC7==1)
+[e $ ! == -> . . _PORTCbits 0 7 `i -> 1 `i 1044  ]
+"165
+[; ;main.c: 165:             {
+{
+"166
+[; ;main.c: 166:                 stat.stateBit.IR1State=1;
+[e = . . _stat 1 1 -> -> 1 `i `a ]
+"168
+[; ;main.c: 168:             }
+}
+[e $U 1045  ]
+"169
+[; ;main.c: 169:             else
+[e :U 1044 ]
+"170
+[; ;main.c: 170:             {
+{
+"171
+[; ;main.c: 171:                 stat.stateBit.IR1State=0;
+[e = . . _stat 1 1 -> -> 0 `i `a ]
+"173
+[; ;main.c: 173:             }
+}
+[e :U 1045 ]
+"175
+[; ;main.c: 175:             _delay((unsigned long)((420)*(32000000/4000000.0)));
+[e ( __delay (1 -> * -> -> 420 `i `d / -> -> 32000000 `l `d .4000000.0 `ul ]
+"176
+[; ;main.c: 176:             if(PORTCbits.RC5==1)
+[e $ ! == -> . . _PORTCbits 0 5 `i -> 1 `i 1046  ]
+"177
+[; ;main.c: 177:             {
+{
+"178
+[; ;main.c: 178:                 stat.stateBit.IR2State=1;
+[e = . . _stat 1 2 -> -> 1 `i `a ]
+"180
+[; ;main.c: 180:             }
+}
+[e $U 1047  ]
+"181
+[; ;main.c: 181:             else
+[e :U 1046 ]
+"182
+[; ;main.c: 182:             {
+{
+"183
+[; ;main.c: 183:                 stat.stateBit.IR2State=0;
+[e = . . _stat 1 2 -> -> 0 `i `a ]
+"185
+[; ;main.c: 185:             }
+}
+[e :U 1047 ]
+"187
+[; ;main.c: 187:             _delay((unsigned long)((420)*(32000000/4000000.0)));
+[e ( __delay (1 -> * -> -> 420 `i `d / -> -> 32000000 `l `d .4000000.0 `ul ]
+"188
+[; ;main.c: 188:             if(PORTCbits.RC3==1)
+[e $ ! == -> . . _PORTCbits 0 3 `i -> 1 `i 1048  ]
+"189
+[; ;main.c: 189:             {
+{
+"190
+[; ;main.c: 190:                 stat.stateBit.IR3State=1;
+[e = . . _stat 1 3 -> -> 1 `i `a ]
+"192
+[; ;main.c: 192:             }
+}
+[e $U 1049  ]
+"193
+[; ;main.c: 193:             else
+[e :U 1048 ]
+"194
+[; ;main.c: 194:             {
+{
+"195
+[; ;main.c: 195:                 stat.stateBit.IR3State=0;
+[e = . . _stat 1 3 -> -> 0 `i `a ]
+"197
+[; ;main.c: 197:             }
+}
+[e :U 1049 ]
+"199
+[; ;main.c: 199:             _delay((unsigned long)((420)*(32000000/4000000.0)));
+[e ( __delay (1 -> * -> -> 420 `i `d / -> -> 32000000 `l `d .4000000.0 `ul ]
+"200
+[; ;main.c: 200:             if(PORTCbits.RC1==1)
+[e $ ! == -> . . _PORTCbits 0 1 `i -> 1 `i 1050  ]
+"201
+[; ;main.c: 201:             {
+{
+"202
+[; ;main.c: 202:                 stat.stateBit.IR4State=1;
+[e = . . _stat 1 4 -> -> 1 `i `a ]
+"203
+[; ;main.c: 203:                 stat.stateBit.IR5State=1;
+[e = . . _stat 1 5 -> -> 1 `i `a ]
+"205
+[; ;main.c: 205:             }
+}
+[e $U 1051  ]
+"206
+[; ;main.c: 206:             else
+[e :U 1050 ]
+"207
+[; ;main.c: 207:             {
+{
+"208
+[; ;main.c: 208:                 stat.stateBit.IR4State=0;
+[e = . . _stat 1 4 -> -> 0 `i `a ]
+"209
+[; ;main.c: 209:                 stat.stateBit.IR5State=0;
+[e = . . _stat 1 5 -> -> 0 `i `a ]
+"211
+[; ;main.c: 211:             }
+}
+[e :U 1051 ]
+"213
+[; ;main.c: 213:             _delay((unsigned long)((420)*(32000000/4000000.0)));
+[e ( __delay (1 -> * -> -> 420 `i `d / -> -> 32000000 `l `d .4000000.0 `ul ]
+"214
+[; ;main.c: 214:             if(PORTAbits.RA6==1)
+[e $ ! == -> . . _PORTAbits 0 6 `i -> 1 `i 1052  ]
+"215
+[; ;main.c: 215:             {
+{
+"216
+[; ;main.c: 216:                stat.stateBit.IR5State=1;
+[e = . . _stat 1 5 -> -> 1 `i `a ]
+"218
+[; ;main.c: 218:             }
+}
+[e $U 1053  ]
+"219
+[; ;main.c: 219:             else
+[e :U 1052 ]
+"220
+[; ;main.c: 220:             {
+{
+"221
+[; ;main.c: 221:                 stat.stateBit.IR5State=0;
+[e = . . _stat 1 5 -> -> 0 `i `a ]
+"223
+[; ;main.c: 223:             }
+}
+[e :U 1053 ]
+"253
+[; ;main.c: 253:          statFinal.stateBit.IR0State=statByPass.stateBit.IR0State||stat.stateBit.IR0State;
+[e = . . _statFinal 1 0 -> -> || != -> . . _statByPass 1 0 `i -> 0 `i != -> . . _stat 1 0 `i -> 0 `i `i `a ]
+"254
+[; ;main.c: 254:          statFinal.stateBit.IR1State=statByPass.stateBit.IR1State||stat.stateBit.IR1State;
+[e = . . _statFinal 1 1 -> -> || != -> . . _statByPass 1 1 `i -> 0 `i != -> . . _stat 1 1 `i -> 0 `i `i `a ]
+"255
+[; ;main.c: 255:          statFinal.stateBit.IR2State=statByPass.stateBit.IR2State||stat.stateBit.IR2State;
+[e = . . _statFinal 1 2 -> -> || != -> . . _statByPass 1 2 `i -> 0 `i != -> . . _stat 1 2 `i -> 0 `i `i `a ]
+"256
+[; ;main.c: 256:          statFinal.stateBit.IR3State=statByPass.stateBit.IR3State||stat.stateBit.IR3State;
+[e = . . _statFinal 1 3 -> -> || != -> . . _statByPass 1 3 `i -> 0 `i != -> . . _stat 1 3 `i -> 0 `i `i `a ]
+"257
+[; ;main.c: 257:          statFinal.stateBit.IR4State=statByPass.stateBit.IR4State||stat.stateBit.IR4State;
+[e = . . _statFinal 1 4 -> -> || != -> . . _statByPass 1 4 `i -> 0 `i != -> . . _stat 1 4 `i -> 0 `i `i `a ]
+"258
+[; ;main.c: 258:          statFinal.stateBit.IR5State=statByPass.stateBit.IR5State||stat.stateBit.IR5State;
+[e = . . _statFinal 1 5 -> -> || != -> . . _statByPass 1 5 `i -> 0 `i != -> . . _stat 1 5 `i -> 0 `i `i `a ]
+"261
+[; ;main.c: 261:          statFinal.stateBit.IR6State=stat.stateBit.IR6State=0;
+[e = . . _statFinal 1 6 = . . _stat 1 6 -> -> 0 `i `a ]
+"262
+[; ;main.c: 262:          statFinal.stateBit.IR7State=stat.stateBit.IR7State=0;
+[e = . . _statFinal 1 7 = . . _stat 1 7 -> -> 0 `i `a ]
+"264
+[; ;main.c: 264:          PORTBbits.RB0=statFinal.stateBit.IR0State;
+[e = . . _PORTBbits 0 0 -> . . _statFinal 1 0 `uc ]
+"265
+[; ;main.c: 265:          PORTCbits.RC6=statFinal.stateBit.IR1State;
+[e = . . _PORTCbits 0 6 -> . . _statFinal 1 1 `uc ]
+"266
+[; ;main.c: 266:          PORTCbits.RC4=statFinal.stateBit.IR2State;
+[e = . . _PORTCbits 0 4 -> . . _statFinal 1 2 `uc ]
+"267
+[; ;main.c: 267:          PORTCbits.RC2=statFinal.stateBit.IR3State;
+[e = . . _PORTCbits 0 2 -> . . _statFinal 1 3 `uc ]
+"268
+[; ;main.c: 268:          PORTCbits.RC0=statFinal.stateBit.IR4State;
+[e = . . _PORTCbits 0 0 -> . . _statFinal 1 4 `uc ]
+"269
+[; ;main.c: 269:          PORTAbits.RA4=statFinal.stateBit.IR5State;
+[e = . . _PORTAbits 0 4 -> . . _statFinal 1 5 `uc ]
+"271
+[; ;main.c: 271:          if(statFinal.state!=statByPass.state)
+[e $ ! != -> . _statFinal 0 `i -> . _statByPass 0 `i 1054  ]
+"272
+[; ;main.c: 272:          {
+{
+"273
+[; ;main.c: 273:             status=0;
+[e = _status -> -> 0 `i `uc ]
+"274
+[; ;main.c: 274:          }
+}
+[e $U 1055  ]
+"275
+[; ;main.c: 275:          else
+[e :U 1054 ]
+"276
+[; ;main.c: 276:          {
+{
+"277
+[; ;main.c: 277:             status=1;
+[e = _status -> -> 1 `i `uc ]
+"278
+[; ;main.c: 278:          }
+}
+[e :U 1055 ]
+"280
+[; ;main.c: 280:         TRISBbits.TRISB4=0;
+[e = . . _TRISBbits 0 4 -> -> 0 `i `uc ]
+"281
+[; ;main.c: 281:         do { LATBbits.LATB3 = 1; } while(0);
+[e :U 1058 ]
+{
+[e = . . _LATBbits 0 3 -> -> 1 `i `uc ]
+}
+[e :U 1057 ]
+"282
+[; ;main.c: 282:          _delay((unsigned long)((10)*(32000000/4000000.0)));
+[e ( __delay (1 -> * -> -> 10 `i `d / -> -> 32000000 `l `d .4000000.0 `ul ]
+"283
+[; ;main.c: 283:          EUSART1_Write(0x01);
+[e ( _EUSART1_Write (1 -> -> 1 `i `uc ]
+"284
+[; ;main.c: 284:          EUSART1_Write(statFinal.state);
+[e ( _EUSART1_Write (1 . _statFinal 0 ]
+"285
+[; ;main.c: 285:          _delay((unsigned long)((200)*(32000000/4000000.0)));
+[e ( __delay (1 -> * -> -> 200 `i `d / -> -> 32000000 `l `d .4000000.0 `ul ]
+"286
+[; ;main.c: 286:          do { LATBbits.LATB3 = 0; } while(0);
+[e :U 1061 ]
+{
+[e = . . _LATBbits 0 3 -> -> 0 `i `uc ]
+}
+[e :U 1060 ]
+"287
+[; ;main.c: 287:            en=0;
+[e = _en -> -> 0 `i `uc ]
+"289
+[; ;main.c: 289:         TRISBbits.TRISB4=1;
+[e = . . _TRISBbits 0 4 -> -> 1 `i `uc ]
+"290
+[; ;main.c: 290:         }
+}
+[e :U 1041 ]
+"298
+[; ;main.c: 298:     }
+}
+[e :U 1031 ]
+[e $U 1032  ]
+[e :U 1033 ]
+"299
+[; ;main.c: 299: }
+[e :UE 1030 ]
+}
+"303
+[; ;main.c: 303: void EUSART1_Write(uint8_t data)
+[v _EUSART1_Write `(v ~T0 @X0 1 ef1`uc ]
+"304
+[; ;main.c: 304: {
+{
+[e :U _EUSART1_Write ]
+"303
+[; ;main.c: 303: void EUSART1_Write(uint8_t data)
+[v _data `uc ~T0 @X0 1 r1 ]
+"304
+[; ;main.c: 304: {
+[f ]
+"305
+[; ;main.c: 305:     while(!(TX1STAbits.TRMT));
+[e $U 1063  ]
+[e :U 1064 ]
+[e :U 1063 ]
+[e $ ! != -> . . _TX1STAbits 0 1 `i -> 0 `i 1064  ]
+[e :U 1065 ]
+"306
+[; ;main.c: 306:     TX1REG=data;
+[e = _TX1REG _data ]
+"308
+[; ;main.c: 308: }
+[e :UE 1062 ]
+}

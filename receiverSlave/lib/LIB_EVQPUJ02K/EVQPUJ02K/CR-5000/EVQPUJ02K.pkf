@@ -1,0 +1,10 @@
+(unit MM)
+
+(package "EVQPUJ02K"
+    (type UNDEF)
+    (uver 2)
+    (mountForm default
+        (footprintRef "EVQPUJ02K")
+        (spec "default")
+    )
+)

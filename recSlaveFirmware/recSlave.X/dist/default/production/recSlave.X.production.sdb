@@ -1,0 +1,407 @@
+[p GLOBOPT AUTOSTATIC IEEE_DBL IEEE_FLT PIC14 PIC14E ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip 16F18056 ]
+[d frameptr 6 ]
+"53 /home/been/Documents/projects/sreenidhi/ir_M3/recSlaveFirmware/recSlave.X/mcc_generated_files/nvm/src/nvm.c
+[e E7372 . `uc
+NVM_OK 0
+NVM_ERROR 1
+]
+"10 /opt/microchip/xc8/v3.00/pic/sources/c99/common/sprcadd.c
+[v ___fladd __fladd `(d  1 e 4 0 ]
+"4 /opt/microchip/xc8/v3.00/pic/sources/c99/common/Umul8_16.c
+[v __Umul8_16 _Umul8_16 `(ui  1 e 2 0 ]
+"6 /opt/microchip/xc8/v3.00/pic/sources/c99/pic/__eeprom.c
+[v ___eecpymem __eecpymem `(v  1 e 1 0 ]
+"39
+[v ___memcpyee __memcpyee `(v  1 e 1 0 ]
+"65 /home/been/Documents/projects/sreenidhi/ir_M3/recSlaveFirmware/recSlave.X/main.c
+[v _uartinit uartinit `(v  1 e 1 0 ]
+"90
+[v _main main `(i  1 e 2 0 ]
+"331
+[v _EUSART1_Write EUSART1_Write `(v  1 e 1 0 ]
+"43 /home/been/Documents/projects/sreenidhi/ir_M3/recSlaveFirmware/recSlave.X/mcc_generated_files/nvm/src/nvm.c
+[v _NVM_Initialize NVM_Initialize `(v  1 e 1 0 ]
+"65
+[v _NVM_StatusClear NVM_StatusClear `(v  1 e 1 0 ]
+"70
+[v _NVM_UnlockKeySet NVM_UnlockKeySet `(v  1 e 1 0 ]
+"207
+[v _EEPROM_Read EEPROM_Read `(uc  1 e 1 0 ]
+"222
+[v _EEPROM_Write EEPROM_Write `(v  1 e 1 0 ]
+"39 /home/been/Documents/projects/sreenidhi/ir_M3/recSlaveFirmware/recSlave.X/mcc_generated_files/system/src/clock.c
+[v _CLOCK_Initialize CLOCK_Initialize `(v  1 e 1 0 ]
+"40 /home/been/Documents/projects/sreenidhi/ir_M3/recSlaveFirmware/recSlave.X/mcc_generated_files/system/src/interrupt.c
+[v _INTERRUPT_Initialize INTERRUPT_Initialize `(v  1 e 1 0 ]
+"62
+[v _INT_CallBack INT_CallBack `(v  1 e 1 0 ]
+"71
+[v _INT_SetInterruptHandler INT_SetInterruptHandler `(v  1 e 1 0 ]
+"75
+[v _INT_DefaultInterruptHandler INT_DefaultInterruptHandler `(v  1 e 1 0 ]
+"38 /home/been/Documents/projects/sreenidhi/ir_M3/recSlaveFirmware/recSlave.X/mcc_generated_files/system/src/pins.c
+[v _PIN_MANAGER_Initialize PIN_MANAGER_Initialize `(v  1 e 1 0 ]
+"39 /home/been/Documents/projects/sreenidhi/ir_M3/recSlaveFirmware/recSlave.X/mcc_generated_files/system/src/system.c
+[v _SYSTEM_Initialize SYSTEM_Initialize `(v  1 e 1 0 ]
+[s S52 . 1 `uc 1 INTEDG 1 0 :1:0 
+`uc 1 . 1 0 :5:1 
+`uc 1 PEIE 1 0 :1:6 
+`uc 1 GIE 1 0 :1:7 
+]
+"368 /opt/microchip/xc8/v3.00/pic/include/proc/pic16f18056.h
+[u S57 . 1 `S52 1 . 1 0 ]
+[v _INTCONbits INTCONbits `VES57  1 e 1 @11 ]
+[s S396 . 1 `uc 1 RA0 1 0 :1:0 
+`uc 1 RA1 1 0 :1:1 
+`uc 1 RA2 1 0 :1:2 
+`uc 1 RA3 1 0 :1:3 
+`uc 1 RA4 1 0 :1:4 
+`uc 1 RA5 1 0 :1:5 
+`uc 1 RA6 1 0 :1:6 
+`uc 1 RA7 1 0 :1:7 
+]
+"405
+[u S405 . 1 `S396 1 . 1 0 ]
+[v _PORTAbits PORTAbits `VES405  1 e 1 @12 ]
+[s S305 . 1 `uc 1 RB0 1 0 :1:0 
+`uc 1 RB1 1 0 :1:1 
+`uc 1 RB2 1 0 :1:2 
+`uc 1 RB3 1 0 :1:3 
+`uc 1 RB4 1 0 :1:4 
+`uc 1 RB5 1 0 :1:5 
+`uc 1 RB6 1 0 :1:6 
+`uc 1 RB7 1 0 :1:7 
+]
+"467
+[u S314 . 1 `S305 1 . 1 0 ]
+[v _PORTBbits PORTBbits `VES314  1 e 1 @13 ]
+[s S375 . 1 `uc 1 RC0 1 0 :1:0 
+`uc 1 RC1 1 0 :1:1 
+`uc 1 RC2 1 0 :1:2 
+`uc 1 RC3 1 0 :1:3 
+`uc 1 RC4 1 0 :1:4 
+`uc 1 RC5 1 0 :1:5 
+`uc 1 RC6 1 0 :1:6 
+`uc 1 RC7 1 0 :1:7 
+]
+"529
+[u S384 . 1 `S375 1 . 1 0 ]
+[v _PORTCbits PORTCbits `VES384  1 e 1 @14 ]
+"595
+[v _TRISA TRISA `VEuc  1 e 1 @18 ]
+"657
+[v _TRISB TRISB `VEuc  1 e 1 @19 ]
+[s S234 . 1 `uc 1 TRISB0 1 0 :1:0 
+`uc 1 TRISB1 1 0 :1:1 
+`uc 1 TRISB2 1 0 :1:2 
+`uc 1 TRISB3 1 0 :1:3 
+`uc 1 TRISB4 1 0 :1:4 
+`uc 1 TRISB5 1 0 :1:5 
+`uc 1 TRISB6 1 0 :1:6 
+`uc 1 TRISB7 1 0 :1:7 
+]
+"674
+[u S243 . 1 `S234 1 . 1 0 ]
+[v _TRISBbits TRISBbits `VES243  1 e 1 @19 ]
+"719
+[v _TRISC TRISC `VEuc  1 e 1 @20 ]
+"781
+[v _TRISE TRISE `VEuc  1 e 1 @22 ]
+"802
+[v _LATA LATA `VEuc  1 e 1 @24 ]
+"864
+[v _LATB LATB `VEuc  1 e 1 @25 ]
+[s S418 . 1 `uc 1 LATB0 1 0 :1:0 
+`uc 1 LATB1 1 0 :1:1 
+`uc 1 LATB2 1 0 :1:2 
+`uc 1 LATB3 1 0 :1:3 
+`uc 1 LATB4 1 0 :1:4 
+`uc 1 LATB5 1 0 :1:5 
+`uc 1 LATB6 1 0 :1:6 
+`uc 1 LATB7 1 0 :1:7 
+]
+"881
+[u S427 . 1 `S418 1 . 1 0 ]
+[v _LATBbits LATBbits `VES427  1 e 1 @25 ]
+"926
+[v _LATC LATC `VEuc  1 e 1 @26 ]
+"988
+[v _LATE LATE `VEuc  1 e 1 @28 ]
+[s S123 . 1 `uc 1 INTF 1 0 :1:0 
+`uc 1 . 1 0 :3:1 
+`uc 1 IOCIF 1 0 :1:4 
+`uc 1 TMR0IF 1 0 :1:5 
+]
+"1022
+[u S128 . 1 `S123 1 . 1 0 ]
+[v _PIR0bits PIR0bits `VES128  1 e 1 @140 ]
+[s S326 . 1 `uc 1 CLC3IF 1 0 :1:0 
+`uc 1 CLC4IF 1 0 :1:1 
+`uc 1 TX1IF 1 0 :1:2 
+`uc 1 RC1IF 1 0 :1:3 
+`uc 1 TX2IF 1 0 :1:4 
+`uc 1 RC2IF 1 0 :1:5 
+`uc 1 SSP1IF 1 0 :1:6 
+`uc 1 BCL1IF 1 0 :1:7 
+]
+"1178
+[u S335 . 1 `S326 1 . 1 0 ]
+[v _PIR3bits PIR3bits `VES335  1 e 1 @143 ]
+"2429
+[v _OSCCON3 OSCCON3 `VEuc  1 e 1 @527 ]
+"2501
+[v _OSCEN OSCEN `VEuc  1 e 1 @529 ]
+"2546
+[v _OSCTUNE OSCTUNE `VEuc  1 e 1 @530 ]
+"2604
+[v _OSCFRQ OSCFRQ `VEuc  1 e 1 @531 ]
+"2644
+[v _ACTCON ACTCON `VEuc  1 e 1 @532 ]
+"9748
+[v _RC1REG RC1REG `VEuc  1 e 1 @1548 ]
+"9768
+[v _TX1REG TX1REG `VEuc  1 e 1 @1549 ]
+"9795
+[v _SP1BRGL SP1BRGL `VEuc  1 e 1 @1550 ]
+"9815
+[v _SP1BRGH SP1BRGH `VEuc  1 e 1 @1551 ]
+"9835
+[v _RC1STA RC1STA `VEuc  1 e 1 @1552 ]
+[s S347 . 1 `uc 1 RX9D 1 0 :1:0 
+`uc 1 OERR 1 0 :1:1 
+`uc 1 FERR 1 0 :1:2 
+`uc 1 ADDEN 1 0 :1:3 
+`uc 1 CREN 1 0 :1:4 
+`uc 1 SREN 1 0 :1:5 
+`uc 1 RX9 1 0 :1:6 
+`uc 1 SPEN 1 0 :1:7 
+]
+"9852
+[u S356 . 1 `S347 1 . 1 0 ]
+[v _RC1STAbits RC1STAbits `VES356  1 e 1 @1552 ]
+"9897
+[v _TX1STA TX1STA `VEuc  1 e 1 @1553 ]
+[s S444 . 1 `uc 1 TX9D 1 0 :1:0 
+`uc 1 TRMT 1 0 :1:1 
+`uc 1 BRGH 1 0 :1:2 
+`uc 1 SENDB 1 0 :1:3 
+`uc 1 SYNC 1 0 :1:4 
+`uc 1 TXEN 1 0 :1:5 
+`uc 1 TX9 1 0 :1:6 
+`uc 1 CSRC 1 0 :1:7 
+]
+"9914
+[u S453 . 1 `S444 1 . 1 0 ]
+[v _TX1STAbits TX1STAbits `VES453  1 e 1 @1553 ]
+"9959
+[v _BAUD1CON BAUD1CON `VEuc  1 e 1 @1554 ]
+"12779
+[v _NVMADRL NVMADRL `VEuc  1 e 1 @7308 ]
+"12849
+[v _NVMADRH NVMADRH `VEuc  1 e 1 @7309 ]
+"12920
+[v _NVMDATL NVMDATL `VEuc  1 e 1 @7310 ]
+"12990
+[v _NVMDATH NVMDATH `VEuc  1 e 1 @7311 ]
+[s S26 . 1 `uc 1 RD 1 0 :1:0 
+`uc 1 WR 1 0 :1:1 
+`uc 1 WREN 1 0 :1:2 
+`uc 1 WRERR 1 0 :1:3 
+`uc 1 FREE 1 0 :1:4 
+`uc 1 LWLO 1 0 :1:5 
+`uc 1 NVMREGS 1 0 :1:6 
+]
+"13064
+[u S34 . 1 `S26 1 . 1 0 ]
+[v _NVMCON1bits NVMCON1bits `VES34  1 e 1 @7312 ]
+"13104
+[v _NVMCON2 NVMCON2 `VEuc  1 e 1 @7313 ]
+"17394
+[v _RB5PPS RB5PPS `VEuc  1 e 1 @7577 ]
+"18410
+[v _RX1PPS RX1PPS `VEuc  1 e 1 @7745 ]
+"18816
+[v _ANSELA ANSELA `VEuc  1 e 1 @7820 ]
+"18928
+[v _WPUA WPUA `VEuc  1 e 1 @7821 ]
+"18990
+[v _ODCONA ODCONA `VEuc  1 e 1 @7822 ]
+"19052
+[v _SLRCONA SLRCONA `VEuc  1 e 1 @7823 ]
+"19114
+[v _INLVLA INLVLA `VEuc  1 e 1 @7824 ]
+"19176
+[v _IOCAP IOCAP `VEuc  1 e 1 @7825 ]
+"19238
+[v _IOCAN IOCAN `VEuc  1 e 1 @7826 ]
+"19300
+[v _IOCAF IOCAF `VEuc  1 e 1 @7827 ]
+"19362
+[v _ANSELB ANSELB `VEuc  1 e 1 @7830 ]
+[s S255 . 1 `uc 1 ANSELB0 1 0 :1:0 
+`uc 1 ANSELB1 1 0 :1:1 
+`uc 1 ANSELB2 1 0 :1:2 
+`uc 1 ANSELB3 1 0 :1:3 
+`uc 1 ANSELB4 1 0 :1:4 
+`uc 1 ANSELB5 1 0 :1:5 
+`uc 1 ANSELB6 1 0 :1:6 
+`uc 1 ANSELB7 1 0 :1:7 
+]
+"19389
+[s S264 . 1 `uc 1 ANSB0 1 0 :1:0 
+`uc 1 ANSB1 1 0 :1:1 
+`uc 1 ANSB2 1 0 :1:2 
+`uc 1 ANSB3 1 0 :1:3 
+`uc 1 ANSB4 1 0 :1:4 
+`uc 1 ANSB5 1 0 :1:5 
+`uc 1 ANSB6 1 0 :1:6 
+`uc 1 ANSB7 1 0 :1:7 
+]
+[u S273 . 1 `S255 1 . 1 0 `S264 1 . 1 0 ]
+[v _ANSELBbits ANSELBbits `VES273  1 e 1 @7830 ]
+"19474
+[v _WPUB WPUB `VEuc  1 e 1 @7831 ]
+"19536
+[v _ODCONB ODCONB `VEuc  1 e 1 @7832 ]
+"19598
+[v _SLRCONB SLRCONB `VEuc  1 e 1 @7833 ]
+"19660
+[v _INLVLB INLVLB `VEuc  1 e 1 @7834 ]
+"19722
+[v _IOCBP IOCBP `VEuc  1 e 1 @7835 ]
+"19784
+[v _IOCBN IOCBN `VEuc  1 e 1 @7836 ]
+"19846
+[v _IOCBF IOCBF `VEuc  1 e 1 @7837 ]
+"19908
+[v _ANSELC ANSELC `VEuc  1 e 1 @7840 ]
+"20020
+[v _WPUC WPUC `VEuc  1 e 1 @7841 ]
+"20082
+[v _ODCONC ODCONC `VEuc  1 e 1 @7842 ]
+"20144
+[v _SLRCONC SLRCONC `VEuc  1 e 1 @7843 ]
+"20206
+[v _INLVLC INLVLC `VEuc  1 e 1 @7844 ]
+"20268
+[v _IOCCP IOCCP `VEuc  1 e 1 @7845 ]
+"20330
+[v _IOCCN IOCCN `VEuc  1 e 1 @7846 ]
+"20392
+[v _IOCCF IOCCF `VEuc  1 e 1 @7847 ]
+"20454
+[v _WPUE WPUE `VEuc  1 e 1 @7861 ]
+"20475
+[v _INLVLE INLVLE `VEuc  1 e 1 @7864 ]
+"20496
+[v _IOCEP IOCEP `VEuc  1 e 1 @7865 ]
+"20517
+[v _IOCEN IOCEN `VEuc  1 e 1 @7866 ]
+"20538
+[v _IOCEF IOCEF `VEuc  1 e 1 @7867 ]
+"41 /home/been/Documents/projects/sreenidhi/ir_M3/recSlaveFirmware/recSlave.X/main.c
+[v _en en `uc  1 e 1 0 ]
+[v _uartData uartData `[2]uc  1 e 2 0 ]
+[v _uartDataCount uartDataCount `uc  1 e 1 0 ]
+[v _status status `uc  1 e 1 0 ]
+[v _keyEn keyEn `uc  1 e 1 0 ]
+[v _buttonCount buttonCount `uc  1 e 1 0 ]
+[s S222 . 1 `a 1 IR0State 1 0 :1:0 
+`a 1 IR1State 1 0 :1:1 
+`a 1 IR2State 1 0 :1:2 
+`a 1 IR3State 1 0 :1:3 
+`a 1 IR4State 1 0 :1:4 
+`a 1 IR5State 1 0 :1:5 
+`a 1 IR6State 1 0 :1:6 
+`a 1 IR7State 1 0 :1:7 
+]
+"58
+[u S231 . 1 `uc 1 state 1 0 `S222 1 stateBit 1 0 ]
+[v _stat stat `S231  1 e 1 0 ]
+[v _statByPass statByPass `S231  1 e 1 0 ]
+[v _statFinal statFinal `S231  1 e 1 0 ]
+"40 /home/been/Documents/projects/sreenidhi/ir_M3/recSlaveFirmware/recSlave.X/mcc_generated_files/nvm/src/nvm.c
+[v _unlockKeyLow unlockKeyLow `VNEuc  1 s 1 unlockKeyLow ]
+"41
+[v _unlockKeyHigh unlockKeyHigh `VNEuc  1 s 1 unlockKeyHigh ]
+"38 /home/been/Documents/projects/sreenidhi/ir_M3/recSlaveFirmware/recSlave.X/mcc_generated_files/system/src/interrupt.c
+[v _INT_InterruptHandler INT_InterruptHandler `*.37(v  1 e 2 0 ]
+"90 /home/been/Documents/projects/sreenidhi/ir_M3/recSlaveFirmware/recSlave.X/main.c
+[v _main main `(i  1 e 2 0 ]
+{
+"327
+} 0
+"65
+[v _uartinit uartinit `(v  1 e 1 0 ]
+{
+"88
+} 0
+"39 /home/been/Documents/projects/sreenidhi/ir_M3/recSlaveFirmware/recSlave.X/mcc_generated_files/system/src/system.c
+[v _SYSTEM_Initialize SYSTEM_Initialize `(v  1 e 1 0 ]
+{
+"45
+} 0
+"38 /home/been/Documents/projects/sreenidhi/ir_M3/recSlaveFirmware/recSlave.X/mcc_generated_files/system/src/pins.c
+[v _PIN_MANAGER_Initialize PIN_MANAGER_Initialize `(v  1 e 1 0 ]
+{
+"117
+} 0
+"43 /home/been/Documents/projects/sreenidhi/ir_M3/recSlaveFirmware/recSlave.X/mcc_generated_files/nvm/src/nvm.c
+[v _NVM_Initialize NVM_Initialize `(v  1 e 1 0 ]
+{
+"46
+} 0
+"65
+[v _NVM_StatusClear NVM_StatusClear `(v  1 e 1 0 ]
+{
+"68
+} 0
+"40 /home/been/Documents/projects/sreenidhi/ir_M3/recSlaveFirmware/recSlave.X/mcc_generated_files/system/src/interrupt.c
+[v _INTERRUPT_Initialize INTERRUPT_Initialize `(v  1 e 1 0 ]
+{
+"50
+} 0
+"71
+[v _INT_SetInterruptHandler INT_SetInterruptHandler `(v  1 e 1 0 ]
+{
+[v INT_SetInterruptHandler@InterruptHandler InterruptHandler `*.37(v  1 p 2 0 ]
+"73
+} 0
+"39 /home/been/Documents/projects/sreenidhi/ir_M3/recSlaveFirmware/recSlave.X/mcc_generated_files/system/src/clock.c
+[v _CLOCK_Initialize CLOCK_Initialize `(v  1 e 1 0 ]
+{
+"53
+} 0
+"70 /home/been/Documents/projects/sreenidhi/ir_M3/recSlaveFirmware/recSlave.X/mcc_generated_files/nvm/src/nvm.c
+[v _NVM_UnlockKeySet NVM_UnlockKeySet `(v  1 e 1 0 ]
+{
+[v NVM_UnlockKeySet@unlockKey unlockKey `us  1 p 2 0 ]
+"74
+} 0
+"331 /home/been/Documents/projects/sreenidhi/ir_M3/recSlaveFirmware/recSlave.X/main.c
+[v _EUSART1_Write EUSART1_Write `(v  1 e 1 0 ]
+{
+[v EUSART1_Write@data data `uc  1 p 1 wreg ]
+[v EUSART1_Write@data data `uc  1 p 1 wreg ]
+[v EUSART1_Write@data data `uc  1 p 1 0 ]
+"336
+} 0
+"222 /home/been/Documents/projects/sreenidhi/ir_M3/recSlaveFirmware/recSlave.X/mcc_generated_files/nvm/src/nvm.c
+[v _EEPROM_Write EEPROM_Write `(v  1 e 1 0 ]
+{
+"225
+[v EEPROM_Write@globalInterruptBitValue globalInterruptBitValue `uc  1 a 1 3 ]
+"222
+[v EEPROM_Write@address address `us  1 p 2 0 ]
+[v EEPROM_Write@data data `uc  1 p 1 2 ]
+"253
+} 0
+"207
+[v _EEPROM_Read EEPROM_Read `(uc  1 e 1 0 ]
+{
+[v EEPROM_Read@address address `us  1 p 2 0 ]
+"220
+} 0
